@@ -152,3 +152,10 @@ Review of the [open issues](https://github.com/jongos/mh-wiki/issues) against th
 - Confirm California application 5 with the Commission. Check the New Mexico FY27 worksheet for newer monthly entries, and ask the relevant agencies for remaining capacity before relying on a pool. Olsberg SPI’s November 2026–April 2027 edition matched all eight program types. Olffi’s public overview did not establish individual state entries. A separate comparison remains open.
 - Two repository PDF copies now have corrected email links under the owner’s limited exception. Original hashes and source commit are on their notes. Publisher landing pages did not expose directly verifiable PDF bytes in this review.
 - Provider listings distinguish contact dates from terms reviews. Recheck call deadlines and amounts at the linked sources before reuse. Monitor both federal bills for new actions after the December 19 review.
+
+## December 19, 2026 Incentive Coverage
+
+Reconciled the canonical MediaHedge Brain research pages Research/Tax Incentives.md, Research/Tax Credit Timing Research.md and Research/International Tax Credits and Incentives.md as research leads only. The public comparisons use agency sources. No policy change or new raw evidence.
+
+- Extend [[wiki/syntheses/international-film-tax-incentives|international comparisons]] as current authorities confirm filing rounds, including Germany, and resolve the Mauritius ceiling and Moroccan effective date.
+- For [[wiki/syntheses/us-film-tax-incentives|U.S. incentives]], confirm Rhode Island calendar versus business days, Arizona treatment at exactly $35 million and current state capacity before quoting definitive timelines or rates. Recheck supplemental jurisdictions for new openings.

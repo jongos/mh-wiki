@@ -57,3 +57,7 @@ The live Brain Home, Underwriting/Collateral Types and Underwriting/MH Underwrit
 ## October 7 Visual Reuse
 
 The original cash-route, rate-ladder and payment-map artwork plus eight regional snapshots were extracted byte-for-byte from this immutable report. They remain dependent illustrations, not new raw evidence. The owner expressly requested relevant report images in the wiki. Film stills and celebrity photographs from the article were excluded. The exact asset mapping and SHA-256 values are recorded in [[wiki/operations/internal-catalog#Visual Lineage]]. Official Georgia, West Virginia and Mississippi program overviews were checked for the displayed rate-ladder claims on October 7; this does not extend the full state-profile review to those entire programs.
+
+## December 19 Supplemental Review
+
+Exclude the October Nebraska nontransferability label from current guidance. See [Nebraska section 77-3131](https://nebraskalegislature.gov/laws/statutes.php?statute=77-3131). The supplemental state checks in the U.S. guide rely on their linked authorities, outside the archived report. No blanket revalidation of the map or of remaining funds.

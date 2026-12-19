@@ -66,6 +66,29 @@ FilmHedge’s [2026 Tax Incentives Report](https://filmhedge.com/report-2026-tax
 
 The supplied report also covers Alabama, Arizona, Arkansas, Colorado, Connecticut, Florida, Hawaii, Indiana, Kentucky, Maine, Maryland, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Utah, Virginia, Washington and West Virginia. Use the report for those states and check their agency rules before building the project’s cash forecast.
 
+## Check the Rules Behind the Map
+
+**Selected checks on December 19, 2026.** Keep the October map as a historical comparison. Use these checks before assigning a cash value to a project.
+
+| State | Decision that changes the forecast |
+| --- | --- |
+| [Nebraska](https://nebraskalegislature.gov/laws/statutes.php?statute=77-3131) | The October guide describes the credit as nontransferable. Section 77-3131(2) permits a transfer to a Nebraska taxpayer in the certification tax year or the next three taxable years. The buyer must pay at least 85% of the credit’s value. Obtain an executable bid and allow time to settle. |
+| [Indiana](https://www.in.gov/dor/files/legislative-synopsis-2025.pdf) | The 2025 Revenue synopsis permits one assignment of all or part of the credit. A buyer of a partial credit cannot assign it onward. Check previous assignments before contracting for a sale. |
+| [Colorado](https://www.leg.colorado.gov/bills/hb24-1358) | HB24-1358 sets a $100,000 minimum expenditure and a 22% maximum rate. Confirm reservation before starting production and budget the awarded rate. |
+| [Maryland](https://commerce.maryland.gov/financial-incentives/tax-incentives/film-production-activity-tax-credit) | Standard productions must exceed $250,000 in direct Maryland costs. Exactly $250,000 misses that test. Check the separate Small Films category before relying on its lower threshold. |
+| [Virginia](https://www.film.virginia.org/incentives/faqs/) | The film office estimates about 30 days from verified documentation for an Opportunity Fund check and about 60 days from tax form submission for a credit check. Neither estimate starts at wrap. |
+
+### Beyond the Original 38 States
+
+- [Delaware](https://business.delaware.gov/film/) dates its 30% qualified in-state expenditure credit to July 1, 2026. Verify the project’s eligible dates and how the holder will realize the credit.
+- [Wisconsin](https://industry.travelwisconsin.com/about-us/film-wisconsin/film-wisconsin-faq) distinguishes refundable proceeds from transferable benefits. For a pass-through entity check whether owners receive the refund. Identify the party with an enforceable duty to remit it.
+- [Iowa](https://opportunityiowa.gov/community/arts-culture/grants-programs/iowa-film-rebate-program) describes a qualified facility process. Verify the facility and an available project round separately. In [Washington, D.C.](https://code.dccouncil.gov/us/dc/council/code/sections/2-1204.11), verify current funding and an award before relying on the statutory rebate fund.
+- A location listing or production assistance from [Idaho](https://commerce.idaho.gov/tourism/film/), [North Dakota](https://www.ndtourism.com/FilmNorthDakota) or [South Dakota](https://sdvisit.com/film-south-dakota/filming-resources) can help plan a shoot. Require separate award evidence before including cash.
+
+For Alaska, Kansas, Michigan, New Hampshire, Vermont and Wyoming, keep legacy programs, regional assistance and lodging savings separate from a new production receivable. Confirm current authority and an open application route for the specific project.
+
+For a shoot abroad, compare the same ledger using [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]].
+
 ## Analysis and Inference
 
 The comparison is a production-planning and lender-diligence framework. It does not rate state credit quality, establish an incentive buyer’s price, confirm remaining allocations or approve a loan. Several productions can share the same agency-processing or payment-cap exposure; incorporate that dependency into [[wiki/concepts/portfolio-construction|Portfolio Construction]].
@@ -76,11 +99,11 @@ Confirm the balance and the production’s place in the queue directly before re
 
 ![[assets/research/incentive-payment-map.png|FilmHedge map classifying the guide’s 38 state profiles by refundable credit, transferable credit, cash award, alternative routes and special treatment]]
 
-*Source: FilmHedge’s [October 6, 2026 report](https://filmhedge.com/report-2026-tax-incentives) and [illustrated article](https://medium.com/filmhedge/film-tax-incentives-2026-state-guide-19f52ed2d437). “Not Covered” means outside the report, not no incentive. Montana’s hatching concerns allocation constraints. California and Massachusetts have conditional alternative routes; state purchases and hybrid programs require their own review.*
+*Source: FilmHedge’s [October 6, 2026 report](https://filmhedge.com/report-2026-tax-incentives) and [illustrated article](https://medium.com/filmhedge/film-tax-incentives-2026-state-guide-19f52ed2d437). “Not Covered” means outside the report, not no incentive. For Nebraska, use the transfer rule above. Montana’s hatching concerns allocation constraints. California and Massachusetts have conditional alternative routes; state purchases and hybrid programs require their own review.*
 
 The eight profiles above retain their individually stated official-source review. For all 38 textual program descriptions, use FilmHedge’s [state directory](https://filmhedge.com/report-2026-tax-incentives#state-incentives). See the [[wiki/syntheses/filmhedge-research-library|Research Library]] for the other reports and evidence limits.
 
-Research links checked: 2026-10-07.
+Supplemental program links checked: 2026-12-19. Research links checked: 2026-10-07.
 
 ## Federal Tax Reading
 
@@ -88,7 +111,7 @@ Compare [[wiki/concepts/section-168k-film-tv-deductions|Section 168(k) Deduction
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/us-film-tax-incentives|U.S. Incentive Guide]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

@@ -51,6 +51,10 @@ Explore the Media Finance Guide as a connected system. The interactive graph sho
 - [[wiki/concepts/section-168k-film-tv-deductions|Section 168(k): Film and Television Deductions]]
 - [[wiki/concepts/proposed-federal-film-tv-credit|Proposed Federal Film and Television Credit]]
 
+## International Production Incentives
+
+- [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]] — compare local spending, qualifying payroll and the cash available for repayment across borders.
+
 ## U.S. Production Incentives
 
 - [[wiki/syntheses/us-film-tax-incentives|U.S. Film and Television Tax Incentives]]

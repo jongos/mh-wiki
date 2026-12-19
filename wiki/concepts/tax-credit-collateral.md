@@ -22,6 +22,10 @@ A bridge loan can help a producer pay bills while waiting for an incentive. The 
 
 Use the [[wiki/syntheses/us-film-tax-incentives|U.S. Incentive Guide]] for eight state profiles and [[wiki/concepts/incentive-monetization|Turning Production Incentives Into Cash]] for refunds, sales, buybacks and grants. Program rates describe earned benefits on eligible expenses; lenders set advance rates separately. Each profile separates the October 6, 2026 rate review from the December 19 check of filing or funding conditions.
 
+## Cross-Border Claims
+
+Start with [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]]. If a local service company claims the benefit and the borrower owns the film, trace the service company’s obligation to remit the proceeds. Obtain the services agreement, evidence of permitted payment instructions and local advice on security and competing claims. Where the agency pays only the claimant, show how cash moves from its account to the lender. Keep any amount without a documented repayment path outside the borrowing base.
+
 ## Underwriting Architecture
 
 ### Eligibility

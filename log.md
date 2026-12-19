@@ -614,3 +614,11 @@ Append-only record. New entries go at the end and use the heading pattern define
 - Carried the verified portions of both conflicting PRs into main. Added scoped listing and terms dates, revised program comparisons, checked bill actions separately from the hearing, retained the corrected Film Finances URL and tested the directory guard. The California February calendar conflict, current program balances and Olffi detail remain open.
 - Owner expressly authorized a limited exception for the historical November 4 log path and three contact destinations in the two 2026 PDFs. Updated manifest and provenance with prior hashes retained on the notes. All 55 pages rendered identically and all other links matched. No history rewrite or publisher-site replacement. Removed the archived-line exemption from Markdown lint.
 - Validation passed with zero lint errors or warnings, all 16 Windows checks and an independent Obsidian audit of 83 exact file hashes and 56 routes, sitemap, SEO and browser interactions. No private or unexpected files. Recovery milestone wiki-v1.33-one-film.
+
+## [2026-12-19] maintenance | International incentives and U.S. collection timing
+
+- Read the canonical tax incentive, timing and international research identified in the backlog, the October report, collateral and co-production sources, and linked official authorities.
+- Added the international guide for 19 markets. Updated the home note, navigator, catalog, generated navigation, U.S. guide, New Jersey, collateral, monetization, co-production, report summary, contradictions and backlog.
+- Kept research separate from policy and archived evidence. Corrected Nebraska transfer guidance, distinguished filing from payment and illustrated FX risk. No private documents imported.
+- Remaining work includes current capacity, unsettled deadlines and further jurisdiction checks in the backlog.
+- Wiki lint passed with zero errors and warnings. Release targets GitHub and Obsidian Publish.

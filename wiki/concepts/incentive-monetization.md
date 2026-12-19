@@ -57,6 +57,20 @@ The resulting cash equals 16.26% of the total budget before financing costs and 
 
 For illustration, six additional months on an unchanged $1,000,000 principal balance at an assumed 12% annual simple interest adds $60,000. Model the facility’s accrual, fixed-interest, fee and extension terms in [[wiki/concepts/financier-return-economics|Return Economics]]; do not label the incentive percentage an investment return.
 
+## Build a Collection Calendar
+
+For each milestone record the trigger, responsible party, supporting document and next action. Distinguish a filing deadline from an agency estimate or a binding payment deadline. Label actual experience with the projects and dates observed.
+
+| Milestone | Evidence to request | What could delay collection? |
+| --- | --- | --- |
+| Reservation | Award letter, allocation year and expiry | An application may still be waiting for capacity. |
+| Final spend | Paid ledger, audit and receipt of a complete filing | A request for corrections can delay the start of review. |
+| Certification | Certificate, named holder and issue date | A holding period or buyer condition may still apply. |
+| Monetization | Accepted return, approved purchase request or signed sale with conditions met | Tax offsets, a missed window or a buyer default can reduce or defer proceeds. |
+| Collection | Bank statement and reconciliation to the claim | Payment may reach a local claimant before the repayment account. |
+
+For a missed annual window, move settlement to the next eligible cycle and recompute interest through that date. For [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]], also record the currency and conversion date for each receipt.
+
 ## Evidence to Collect
 
 Keep the application and award, applicable rules, qualified-cost model, payroll and vendor support, audit engagement, filing calendar, certificate, buyer or agency payment evidence, and [[wiki/concepts/cash-control-and-waterfalls|Cash-Control Documents]] aligned. Track changes through [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]]. A completion guaranty does not by itself cure an ineligible cost, missed filing or incentive shortfall.

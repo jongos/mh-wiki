@@ -96,6 +96,7 @@ The 2026-09-30 reader-interface refinement places four audience/task routes near
 
 Ten public pages add a comparison hub, cash-conversion framework and eight selected state profiles. One secondary report is archived; companion workbooks do not increase evidence counts. Exact primary links and scoped gaps are retained on each state page.
 
+- [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]]
 - [[wiki/syntheses/us-film-tax-incentives|U.S. Film and Television Tax Incentives]]
 - [[wiki/concepts/incentive-monetization|Turning Production Incentives into Cash]]
 - [[wiki/entities/california-film-incentives|California Film and Television Incentives]]

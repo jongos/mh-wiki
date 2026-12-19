@@ -111,6 +111,10 @@ For a quicker comparison of repayment sources, open the [[wiki/syntheses/repayme
 - [[wiki/concepts/section-168k-film-tv-deductions|Section 168(k): Film and Television Deductions]]
 - [[wiki/concepts/proposed-federal-film-tv-credit|Proposed Federal Film and Television Credit]]
 
+## International Production Incentives
+
+- [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]] — compare local spending, qualifying payroll and the cash available for repayment across borders.
+
 ## U.S. Production Incentives
 
 Start with the U.S. guide, compare cash routes, then open a state profile. The eight profiles have a scoped October 6, 2026 official-source review; the linked report provides broader coverage.

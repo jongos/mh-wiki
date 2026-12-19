@@ -37,6 +37,8 @@ Compare the total delivered cost after eligible support, additional travel, loca
 
 Record the exchange rate and currency of every commitment and material use. Show the unhedged mismatch and the cost, settlement date and counterparty of any hedge. A budget conversion rate alone does not fix the cash conversion rate.
 
+Use [[wiki/syntheses/international-film-tax-incentives|International Film and Television Incentives]] to build a cost schedule for each producer. Assign each invoice to the entity that incurred and paid it. Flag shared costs and other public assistance for both authorities before combining awards. Trace each payment through the co-production agreement to the party responsible for repayment.
+
 ## Analysis and Inference
 
 Review the financing as one production even when each partner prepares a local budget. Eliminate intercompany transfers and duplicate support before totaling sources. Check that territorial carve-outs in the coproduction agreement match the [[wiki/concepts/chain-of-title-and-rights|Rights Schedule]] and lender assignments. Use [[wiki/syntheses/finance-and-ip-directory|Official Funding Routes]] for current application documents; [Telefilm’s Production Program](https://telefilm.ca/en/financing/production) provides finance-plan and budget templates for its own applicants.

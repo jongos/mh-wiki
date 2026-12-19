@@ -29,6 +29,8 @@ Eligible credits have a transfer route. For original applications approved from 
 
 Determine the claimant’s category before using any purchase assumption. Separate original approval date, certificate issuance, holding period, purchase application and expected receipt. Compare an eligible purchase against an actual third-party bid after costs and time, rather than selecting the larger face percentage automatically.
 
+[Taxation’s annual filing window](https://www.nj.gov/treasury/taxation/taxcreditpurchase.shtml) opens July 15 and ends **before August 31**. For example, a qualifying certificate issued August 31, 2026 turns one year old just as the 2027 window closes. Under that schedule the first opportunity to apply would be July 15, 2028. Allow separately for acceptance, the annual cap and settlement.
+
 ## Program Verification
 
 The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.

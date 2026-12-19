@@ -84,3 +84,7 @@ When a true conflict appears, add a row with both source links, dates, scope, af
 ## December 19, 2026 Calendar and Capacity Review
 
 California Film Commission application 5 uses February 8–10, 2027 in its event dates and application field but March 8–10 in the opening line. Application 6 independently lists March 8–10. [[wiki/entities/california-film-incentives|California]] retains the conflict pending agency clarification. The [[wiki/entities/new-mexico-film-incentives|New Mexico]] FY27 worksheet has figures through October only. Its historical remaining balance cannot be read as live availability.
+
+## December 19, 2026 Transfer Rules
+
+The October 6 FilmHedge report labels Nebraska nontransferable. [Section 77-3131(2)](https://nebraskalegislature.gov/laws/statutes.php?statute=77-3131) expressly permits transfers. The [[wiki/syntheses/us-film-tax-incentives|U.S. guide]] follows the statute for transfers and preserves the original map as historical. Confirm any specific award and transfer paperwork separately.
