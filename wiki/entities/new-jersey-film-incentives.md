@@ -2,7 +2,7 @@
 title: New Jersey Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -31,7 +31,11 @@ Determine the claimant’s category before using any purchase assumption. Separa
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The [NJEDA FAQ, questions 13–15](https://www.njeda.gov/wp-content/uploads/2026/03/FAQ_2026-v1.pdf) identifies a $100 million annual film allocation and separate $150 million allocations for studio partners and film-lease production companies. A future-year allocation delays issuance until at least the start of that fiscal year. Separately, [Taxation](https://www.nj.gov/treasury/taxation/taxcreditpurchase.shtml) lists a $160 million FY 2027 ceiling for the Director’s purchase program. Do not add that ceiling to production awards.
+
+Continue with [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]].
 
 ## Report Context
 
@@ -50,5 +54,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

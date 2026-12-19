@@ -29,6 +29,22 @@ Ten films may depend on a single distributor paying on time. Group loans by what
 4. **Maturity and liquidity:** expected collections, extensions, undrawn commitments and funding obligations.
 5. **Risk and return cohorts:** score, advance rate, exception, duration, delinquency, recovery and realized economics.
 
+## Single Pictures and Slate Facilities
+
+A single-picture loan starts with one film’s budget, rights and repayment schedule. A slate facility can support multiple titles under one agreement. A [historical Lionsgate announcement](https://www.sec.gov/Archives/edgar/data/929351/000095013407012442/v30618exv99w1.htm) illustrates financing across a group of releases. Check the facility documents before assuming any two films share receipts.
+
+| Decision | One Film | Multiple Films |
+| --- | --- | --- |
+| Can the producer draw? | Verify the film’s closing conditions and remaining commitment. | Check each title’s admission, title limit, total facility headroom and any suspension after a default. |
+| Can receipts move? | Trace the title’s collections and release instructions. | Check whether one title can repay another and who authorizes the transfer. |
+| Can the lender release rights? | Reconcile the payoff and outstanding obligations. | Check title release conditions even if that film has paid its own balance. |
+
+## Analysis and Inference
+
+Suppose Film A has $300,000 left after its debt and Film B owes $200,000 more than it collected. With separate accounts and no right to use A’s cash, B still has a $200,000 shortfall. If the agreement expressly pools those receipts and gives both debts priority over equity, $100,000 remains after paying B. The same total cash produces different outcomes for each film’s investors.
+
+Test delays across titles that share the same buyer or incentive office. A facility can run out of drawable cash even when each film is within its individual limit.
+
 ## Allocation Process
 
 Test each proposed loan for standalone credit quality and incremental portfolio impact. Measure current funded principal, committed but undrawn amounts and stressed loss contribution. Use hard prohibitions, approval thresholds and watch levels with clear calculation rules. Correlation overlays capture shared delivery and market dependencies. Maturity ladders and reserve forecasts test whether collections can support commitments. Exceptions consume a finite budget attributed to the relevant risk factor.

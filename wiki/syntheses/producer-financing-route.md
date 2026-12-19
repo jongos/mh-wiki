@@ -2,9 +2,9 @@
 title: "A Producer’s Guide to Financing"
 type: synthesis
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-11-15
-source_count: 4
+source_count: 6
 publish: true
 description: "Prepare a film for financing with a clear package, rights record, budget, finance plan, distribution strategy, data room and documented closing conditions."
 tags:
@@ -36,9 +36,34 @@ Use [[wiki/concepts/full-financing|Full Financing]] and the [[wiki/syntheses/fil
 
 Approach [[wiki/concepts/equity-financing-and-recoupment|Equity Investors]] with rights, recoupment terms and downside economics. Approach lenders with evidenced repayment assets and completion funding. Match [[wiki/concepts/grants-and-soft-money|Grants and Public Support]] to geography, format, stage and eligible applicant. Use the [[wiki/syntheses/finance-and-ip-directory|Finance and IP Directory]] to identify the relevant route.
 
+## Choose a Financing Structure
+
+| Production Need | Possible Structure | What Could Prevent Repayment? |
+| --- | --- | --- |
+| A buyer owes money after delivery | [[wiki/concepts/pre-sales-collateral\|Pre-sale loan]] | Rejected delivery, buyer default or deductions |
+| A qualifying incentive arrives after costs are paid | [[wiki/concepts/tax-credit-collateral\|Incentive bridge]] | Audit reduction, failed transfer or delayed refund |
+| Rights remain unsold | [[wiki/concepts/gap-collateral\|Gap or junior borrowing]] | A sale never closes or senior claims absorb the proceeds |
+| Several films need funding | [[wiki/concepts/portfolio-construction#Single Pictures and Slate Facilities\|Slate facility]] | A title fails admission or a shared limit blocks draws |
+| Release expenses precede collections | [[wiki/concepts/distribution-economics#Loans for Prints and Advertising\|P&A loan]] | Receipts after fees fall short of campaign debt |
+
+A slate describes how many titles a facility can support. Each film still needs its own repayment analysis. For a series, [[wiki/concepts/television-and-streaming-finance#Compare Two Offers for the Same Season|compare a cost-plus offer with a license]] before treating the buyer’s commitment as full funding.
+
 ## Organize the Data Room
 
 Keep a dated index with current versions of company records, rights agreements, budget, schedule, finance plan, weekly cash flow, bankable contracts, incentive evidence, insurance/completion proposals, investor terms and delivery requirements. Provide a conditions list showing each missing approval or document, its owner and due date. Restrict access to personal and confidential records.
+
+## Documents to Check at Each Stage
+
+| Stage | Who Brings What | Decision Before Proceeding |
+| --- | --- | --- |
+| First review | Producer supplies rights summary, budget, schedule, finance plan and weekly cash forecast | Can each cost be paid when due? |
+| Underwriting | Sales agent separates signed contracts from estimates. Incentive adviser supplies the qualifying-cost schedule and application status. | Which receipts can support the loan, in what amount and when? |
+| Closing | Counsel supplies signed agreements, assignments, consents and payment directions. Producer supplies equity evidence and coverage documents. | Have the parties met or expressly waived each closing condition? |
+| Each draw | Production accountant supplies actual costs, bank balance, unpaid bills, revised cost to finish and draw request | Does available cash still cover delivery after this draw? |
+| Delivery | Producer provides delivery list, buyer notices, cure record and written acceptance | Which payment clock has started? |
+| Collection and payoff | Collection manager supplies statements and bank receipts. Servicer supplies payoff and release records. | Do actual deposits and allocations match each party’s entitlement? |
+
+If a damaged set stops filming, the producer should document the loss, give required notices and update the schedule and cost to finish. Check [[wiki/concepts/production-insurance|production insurance]] for covered loss and the [[wiki/concepts/completion-protection|completion guaranty]] for completion remedies. The lender still needs a draw decision. Identify who will fund repairs before any claim payment arrives.
 
 ## Confirm Funding Before Production and Each Draw
 
@@ -58,6 +83,8 @@ Links checked: 2026-11-15.
 
 <!--
 ## Source Basis
+
+The interrupted draw scenario applies [[wiki/sources/completion-bonds-crash-course]] and [[wiki/sources/film-production-insurance-stack]].
 
 [[wiki/sources/sundance-catalyst-review]] · [[wiki/sources/why-a-production-must-be-fully-financed]] · [[wiki/sources/how-mediahedge-sizes-a-loan]] · [[wiki/sources/where-the-financiers-return-comes-from]]
 -->

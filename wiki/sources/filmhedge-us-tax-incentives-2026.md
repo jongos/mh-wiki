@@ -2,7 +2,7 @@
 title: FilmHedge U.S. Tax Incentives Report 2026
 type: source
 status: current
-updated: 2026-10-07
+updated: 2026-12-19
 as_of: 2026-10-06
 ingested: 2026-10-06
 source_file: "[[raw/sources/FilmHedge_Tax_Incentives_2026_10_06_final.docx]]"
@@ -38,7 +38,7 @@ Reader-suitable claims are the comparison framework and state facts specifically
 
 ## Reconciliation and Limits
 
-Louisiana’s general page retains older caps; Revenue’s newer notice supports the report’s $125 million figures. California’s overview repeats inconsistent local-hire descriptions, so the guide does not choose an unsupported blanket bonus. Massachusetts’ 2026 application expressly states the alternative location test. New Mexico’s agency landing page still shows FY 2026; the report’s FY 2027 figure remains a scoped verification gap. See [[wiki/operations/contradictions|Contradictions Register]] and [[wiki/operations/research-backlog|Research Backlog]].
+Louisiana’s general page retains older caps; Revenue’s newer notice supports the report’s $125 million figures. California’s overview repeats inconsistent local-hire descriptions, so the guide does not choose an unsupported blanket bonus. Massachusetts’ 2026 application expressly states the alternative location test. In October, New Mexico’s agency page showed FY 2026. On December 19, the agency’s FY 2027 notice confirmed the report’s $150 million cap. Unused capacity remains a separate question. See [[wiki/operations/contradictions|Contradictions Register]] and [[wiki/operations/research-backlog|Research Backlog]].
 
 The live Brain Home, Underwriting/Collateral Types and Underwriting/MH Underwriting were refreshed read-only. Qualitative company guidance remains transaction-specific and approval-driven. No confidential numerical policy, transaction record or Brain document was imported. The companion workbooks’ Notes refer to an illustrated precursor, so they are used as dependent cross-checks rather than a replacement for this final document.
 

@@ -2,7 +2,7 @@
 title: New Mexico Film and Television Incentives
 type: entity
 status: needs-review
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -23,7 +23,7 @@ The base credit is 25% on qualified New Mexico expenditure. Program guidance des
 
 ## Route to Cash
 
-Taxation and Revenue publishes claimed and paid amounts and fiscal-year capacity. The reviewed agency overview displays a $140 million **FY 2026** cap; the October report gives $150 million for FY 2027. Resolve the FY 2027 amount against the agency’s current schedule and confirm remaining capacity before underwriting a payment date. See the [official film-production credit page](https://www.tax.newmexico.gov/tax-professionals/tax-credits-overview-forms/film-production-tax-credit/).
+New Mexico Taxation and Revenue lists a **$150 million FY 2027 film fund cap**. The $140 million figure in the earlier schedule applied to FY 2026. See the [official film-production credit page](https://www.tax.newmexico.gov/tax-professionals/tax-credits-overview-forms/film-production-tax-credit/).
 
 ## Analysis and Inference
 
@@ -31,7 +31,11 @@ Separate resident and nonresident labor, approved vendors, locations and the sta
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the FY 2027 payment cap and the production’s position in the payment queue. Continue with [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The state now identifies the FY 2027 cap. For a projected refund, obtain the latest amounts claimed and paid, check whether partner rules apply and confirm the production’s position in the payment queue. The published ceiling alone cannot establish the balance still available.
+
+Continue with [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]].
 
 ## Report Context
 
@@ -50,5 +54,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

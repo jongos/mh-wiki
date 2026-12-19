@@ -2,7 +2,7 @@
 title: Massachusetts Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -32,7 +32,11 @@ Compare net buyer proceeds with the eligible refund on the same tax-offset and c
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The [Massachusetts Film Office](https://mafilm.org/tax-incentives/) lists no annual or project cap. Preserve separate payroll records and a day-by-day shooting log. Under [Revenue’s location tests](https://www.mass.gov/info-details/film-incentive-tax-credit), exactly 75% of expenses falls short of the spending test, while exactly 75% of filming days meets the days test.
+
+Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
 
 ## Report Context
 
@@ -51,5 +55,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

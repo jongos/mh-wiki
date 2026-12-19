@@ -2,7 +2,7 @@
 title: Illinois Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -31,7 +31,11 @@ Tag each wage by residency, role, compensation limit and bonus eligibility. Avoi
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/incentive-monetization|Cash Routes]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The [film office’s filing checklist and FAQ](https://dceo.illinois.gov/whyillinois/film/filmtaxcredit/faqs.html) require receipt of film and TV applications five business days before shooting. Commercials have a separate 24-hour deadline. The office lists no overall program or applicant credit cap. Individual wage limits still apply.
+
+Continue with [[wiki/concepts/incentive-monetization|Cash Routes]].
 
 ## Report Context
 
@@ -50,5 +54,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

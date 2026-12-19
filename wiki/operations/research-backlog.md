@@ -74,7 +74,7 @@ The September 30 [[wiki/operations/underwriting-refresh-2026-09-30|underwriting 
 
 ## U.S. Incentive Review Follow-Up - October 6, 2026
 
-- Confirm New Mexico FY 2027 statutory payment ceiling, current claims/remaining capacity and partner exclusions before replacing the scoped gap in its state page.
+- The December 19 review confirmed the New Mexico FY 2027 agency ceiling. Obtain dated remaining capacity, queue position and partner treatment for a specific project.
 - Resolve California’s duplicated local-hire wording by category using current binding guidance or written agency confirmation.
 - Extend primary review to the remaining 30 report profiles before adding their numerical rules as current wiki guidance; prioritize the report’s Montana availability, North Carolina commitments, Kentucky 2026 thresholds and Rhode Island cap reconciliations.
 - Refresh application windows, tax forms, transfer fees and award-year availability at transaction review; no point-in-time public summary establishes an available allocation or payment date.
@@ -140,3 +140,9 @@ Review of the [open issues](https://github.com/jongos/mh-wiki/issues) against th
 
 - [32](https://github.com/jongos/mh-wiki/pull/32) — Keep the verification method and comparisons. Date each added amount and intake cycle independently. The November 18 Catapult record lists the homepage and contact route only. Use “not found on the reviewed page” when a source is silent.
 - [33](https://github.com/jongos/mh-wiki/pull/33) — Keep the simpler introduction with qualified risk language. Verify the federal update against committee records and both bill histories. The draft describes December 24 in the past on December 19. Check the New York pool rules and handling of exhausted allocations before publication. Regenerate navigation and record the operation.
+
+## December 19 Follow-Up on Reader Priorities
+
+- Issues 14–16 and 21–24 now have practical examples in the producer guide, worked model narrative and pre-sales guide. The calendar and currency scenario are editorial assumptions. No workbook inputs changed.
+- Issue 37 now covers release lending, streaming offers, super gap, junior priority and slate facilities. Music and animation program details require separate jurisdiction-specific research.
+- Issue 35 now has a scoped eight-state authority check. Keep California dates and live balances open pending dated agency notices. Confirm project-specific payroll treatment, eligibility and payment timing before relying on any schedule. The application check does not refresh every historical rate or report illustration.

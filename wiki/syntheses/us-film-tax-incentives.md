@@ -2,7 +2,7 @@
 title: U.S. Film and Television Tax Incentives
 type: synthesis
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -18,7 +18,7 @@ tags:
 
 A useful incentive comparison starts with the production budget and ends with a credible collection schedule. The largest advertised percentage can produce less usable cash than a lower rate applied to more of the budget, with fewer deductions and earlier payment.
 
-This guide adds eight detailed state profiles to the broader FilmHedge report covering 38 states. The eight profiles compare different incentive structures. Program claims below were checked against the official sources linked in each profile on **October 6, 2026**.
+This guide adds eight detailed state profiles to the broader FilmHedge report covering 38 states. The eight profiles compare different incentive structures. The rate comparison reflects the October 6, 2026 review. The December 19, 2026 update checks filing deadlines and funding constraints against the authorities linked under Program Verification in each profile.
 
 ## Compare the Cash Route First
 
@@ -34,6 +34,17 @@ This guide adds eight detailed state profiles to the broader FilmHedge report co
 | [[wiki/entities/new-york-film-incentives\|New York]] | 30% qualified production expenses; conditional regional and other additions | Refundable credit. Main and independent-film programs are separate routes. |
 
 These are selected gross rates on different expense bases, before monetization and financing costs. Read each profile for the supporting official authority and conditions; do not multiply a headline rate by the entire budget or add all available bonuses together.
+
+## Plan the Application Before Scheduling Production
+
+| Decision | What to Check |
+| --- | --- |
+| When can we file? | California uses category windows. Georgia ties filing to the start of photography. Illinois requires film and TV submissions before shooting. |
+| Does the pool have room? | New York’s independent-film program separates projects by qualified costs. Its 2026 Pool 1 filled. Check the two 2027 windows in the New York profile. |
+| Which fiscal year matters? | New Jersey can assign a later allocation year. Louisiana limits reservations and claims separately. New Mexico lists a $150 million FY 2027 film fund ceiling. |
+| What if there is no annual cap? | Georgia, Illinois and Massachusetts still require qualifying costs and documentation. Model the time to verification and payment separately. |
+
+For every location, put the filing deadline, expected decision, earliest eligible spend, audit, certificate and cash receipt on separate lines of the production schedule. Record who can confirm each date.
 
 ## Build a Comparable Location Budget
 
@@ -53,7 +64,7 @@ The supplied report also covers Alabama, Arizona, Arkansas, Colorado, Connecticu
 
 The comparison is a production-planning and lender-diligence framework. It does not rate state credit quality, establish an incentive buyer’s price, confirm remaining allocations or approve a loan. Several productions can share the same agency-processing or payment-cap exposure; incorporate that dependency into [[wiki/concepts/portfolio-construction|Portfolio Construction]].
 
-Links checked: 2026-10-06. Review scope and unresolved items are stated above.
+Confirm the balance and the production’s place in the queue directly before relying on a payment date.
 
 ## A Map of Payment Routes
 
@@ -76,5 +87,5 @@ Compare [[wiki/concepts/section-168k-film-tv-deductions|Section 168(k) Deduction
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. See each profile for the October 6 baseline and December 19 planning review. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

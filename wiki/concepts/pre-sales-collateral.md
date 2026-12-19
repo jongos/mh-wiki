@@ -53,6 +53,20 @@ Suppose the producer sends the master in month 8, but one buyer rejects the pack
 
 See how this hypothetical loan fits into [[wiki/syntheses/film-finance-worked-example#Three Loans on a Separate Film|the $10 million financing plan]].
 
+## Collect a Foreign-Currency Installment
+
+Consider a separate hypothetical license. The buyer owes €500,000 thirty days after accepting delivery. The producer expects $550,000 at $1.10 per euro. On the due date, a permitted €10,000 deduction leaves €490,000. The bank converts the money at $1.05 per euro and deducts a $500 wire fee.
+
+| Step | USD |
+| --- | ---: |
+| Original forecast | $550,000 |
+| Deduction at the forecast rate | ($11,000) |
+| Exchange movement on the remaining €490,000 | ($24,500) |
+| Bank charge | ($500) |
+| **Cleared receipt** | **$514,000** |
+
+Match the acceptance notice, remittance advice, exchange confirmation and statement for the designated account. With $520,000 due on that loan and no other cash, the borrower still needs $6,000 even though the buyer paid on time. Check who carries the exchange risk and whether any hedge settles on the same date.
+
 ## Diligence Questions
 
 - Are the agreement, legal parties, signatories, rights, minimum guarantee and installments final?

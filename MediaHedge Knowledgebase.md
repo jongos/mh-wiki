@@ -36,14 +36,14 @@ For a wider view, compare the [[wiki/syntheses/media-finance-lending-landscape|M
 Start with the producer route, follow the worked transaction, then compare the funding and rights structures.
 
 - [[wiki/concepts/equity-financing-and-recoupment|Equity Financing and Recoupment]]
-- [[wiki/concepts/distribution-economics|Distribution Economics]]
+- [[wiki/concepts/distribution-economics|Distribution Economics]] — release loans, fees and net proceeds.
 - [[wiki/concepts/chain-of-title-and-rights|Chain of Title and Rights Clearance]]
-- [[wiki/syntheses/producer-financing-route|A Producer’s Guide to Financing]]
+- [[wiki/syntheses/producer-financing-route|A Producer’s Guide to Financing]] — compare five funding choices and check documents at each stage.
 - [[wiki/concepts/grants-and-soft-money|Grants, Fiscal Sponsorship and Soft Money]]
 - [[wiki/concepts/international-coproduction|International Coproduction]]
-- [[wiki/concepts/television-and-streaming-finance|Television and Streaming Finance]]
+- [[wiki/concepts/television-and-streaming-finance|Television and Streaming Finance]] — compare two offers for the same season.
 - [[wiki/concepts/ip-monetization-beyond-screen|Monetizing IP Beyond the Screen]]
-- [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]] — an editable cash schedule and waterfall, plus a separate $10 million plan comparing three loans.
+- [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]] — an editable model, collection calendar and waterfall, plus a separate $10 million plan comparing three loans.
 - [[wiki/syntheses/finance-and-ip-directory|Film Finance and IP Partner Directory]]
 
 ## Questions for Financing Partners
@@ -100,7 +100,7 @@ For a quicker comparison of repayment sources, open the [[wiki/syntheses/repayme
 ### Build a Durable Financing Partnership
 
 - [[wiki/concepts/forward-flow-governance|Financing-Partner Governance]] — how partners divide authority, ownership and servicing responsibilities.
-- [[wiki/concepts/portfolio-construction|Portfolio Construction]] — how investors manage shared risks and liquidity.
+- [[wiki/concepts/portfolio-construction|Portfolio Construction]] — single-picture and slate borrowing, shared risks and liquidity.
 - [[wiki/concepts/financier-return-economics|Return Economics]] — how actual cash timing, costs and losses affect realized performance.
 
 ## Federal Film and Television Tax Rules
@@ -112,7 +112,7 @@ For a quicker comparison of repayment sources, open the [[wiki/syntheses/repayme
 
 Start with the U.S. guide, compare cash routes, then open a state profile. The eight profiles have a scoped October 6, 2026 official-source review; the linked report provides broader coverage.
 
-- [[wiki/syntheses/us-film-tax-incentives|U.S. Film and Television Tax Incentives]]
+- [[wiki/syntheses/us-film-tax-incentives|U.S. Film and Television Tax Incentives]] — eight profiles with filing and funding checks.
 - [[wiki/concepts/incentive-monetization|Turning Production Incentives into Cash]]
 - [[wiki/entities/california-film-incentives|California Film and Television Incentives]]
 - [[wiki/entities/georgia-film-incentives|Georgia Film and Television Incentives]]

@@ -2,7 +2,7 @@
 title: "Distribution Economics"
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-11-15
 source_count: 3
 publish: true
@@ -40,6 +40,16 @@ This sequence describes the economic deductions, not a mandatory payment route. 
 | Cross-collateralization | Whether one territory, medium or title pays another’s unrecouped costs |
 | Statements and audit | Reporting periods, payment dates, records access, objection deadlines and recovery of audit costs |
 | Delivery and termination | Acceptance requirements, cure periods, rights reversion and treatment of unrecouped sums |
+
+## Loans for Prints and Advertising
+
+Prints and advertising (P&A) covers the cost of bringing a film to audiences. A distributor might pay for the campaign out of pocket or borrow to pay vendors before ticket revenue arrives. A [historical SEC filing describing a P&A facility](https://www.sec.gov/Archives/edgar/data/1532981/000117152020000426/eps9278.htm) illustrates a secured revolving loan for this purpose.
+
+Follow two agreements. The loan specifies who borrows, what receipts secure the debt, when interest runs and who bears a shortfall. The distribution agreement specifies which release costs the distributor can recover from the film. A lender’s right to interest does not by itself authorize the distributor to charge that interest to the producer.
+
+Suppose a distributor borrows $100,000 for an approved campaign. Assume the $100,000 of expenses in the example below consists entirely of that approved campaign. If the loan costs another $8,000 and the producer never agreed to financing costs, keep that $8,000 on the distributor’s ledger. Deducting both the $100,000 invoice and the loan principal would charge the film twice.
+
+Before approving release spending, match the campaign budget, invoices, draw requests, recoupment cap and bank instructions. Ask whether other titles can absorb a loss and whether a production lender must consent to the claim on receipts.
 
 ## A Simple Net-Receipts Bridge
 

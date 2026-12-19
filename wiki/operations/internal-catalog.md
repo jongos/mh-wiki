@@ -232,3 +232,9 @@ Reviewed all ten new public guides and both extended federal tax guides on Novem
 - [[wiki/sources/film-finance-external-directories-contacts-review|Film Finance and Funding Directories — Contact Review]]
 
 Six limited public-source research records support six category pages. Counts refer to retained records, not provider totals or independent confirmations. Live Brain Company/Company Overview.md refreshed November 18 for qualitative parent/subsidiary consistency; public FilmHedge and MediaHedge sites independently support the published entry. No private Brain content imported.
+
+## December 19, 2026 Financing and Application Review
+
+- [[wiki/syntheses/producer-financing-route|Producer guide]] compares five structures and adds a staged document checklist and interrupted draw. [[wiki/syntheses/film-finance-worked-example|Worked model]] now has a calendar through final reconciliation.
+- [[wiki/concepts/distribution-economics|Distribution]] covers release loans, [[wiki/concepts/gap-collateral|gap]] covers junior claims, [[wiki/concepts/portfolio-construction|portfolio construction]] compares slate and single-title facilities, [[wiki/concepts/pre-sales-collateral|pre-sales]] traces conversion and [[wiki/concepts/television-and-streaming-finance|streaming]] compares two offers.
+- [[wiki/syntheses/us-film-tax-incentives|Eight state profiles]] separate the October baseline from December filing and capacity checks. No new archived evidence.

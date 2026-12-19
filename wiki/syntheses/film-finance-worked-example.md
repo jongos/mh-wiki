@@ -84,6 +84,23 @@ Read [[wiki/concepts/equity-financing-and-recoupment|Equity Recoupment]] and [[w
 
 Links checked: 2026-11-15.
 
+## When the Money Moves
+
+This calendar uses the workbook’s base case. The months after production are illustrative additions. Assume each receipt clears at the start of the stated month, the collection manager deducts 1% on receipt and equity waits for a final reconciliation.
+
+| When | Cash Event | Balance After the Event |
+| --- | --- | --- |
+| Weeks 1–8 | $400,000 equity funds $250,000 of spending | $150,000 production cash |
+| Weeks 9–16 | $390,000 net pre-sale draw and $450,000 spending | $90,000 production cash |
+| Weeks 17–24 | $210,000 net incentive draw and $300,000 spending | $0 production cash and $700,000 senior principal outstanding |
+| Month 7 | Buyer accepts delivery | $700,000 still outstanding |
+| Month 8 | $500,000 pre-sale less $5,000 collection fee repays $495,000 | $205,000 senior principal remains |
+| Month 10 | $500,000 net new sales less $5,000 fee pays the last $205,000 of principal | $290,000 held for distribution |
+| Month 14 | $300,000 incentive less $3,000 fee adds $297,000 | $587,000 held for distribution |
+| Final reconciliation | Pay investors $513,500 and producers $73,500 | $0 unallocated |
+
+If the incentive slips three months, senior principal in this example is already paid. The delay still matters to investors because the assumed hold keeps their cash in the account. Check whether interim distributions are permitted before forecasting a payment date.
+
 ## Three Loans on a Separate Film
 
 This second example uses a $10 million budget and sits outside the Excel model. All amounts, rates and dates are invented for teaching. Each loan relies on a different source of repayment.

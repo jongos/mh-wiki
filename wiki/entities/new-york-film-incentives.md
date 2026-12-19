@@ -2,7 +2,7 @@
 title: New York Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -25,6 +25,8 @@ The main program offers 30% of qualified production expenses with $700 million a
 
 The separate independent-film program has a $100 million annual allocation and a 30% starting credit on qualified costs, with its own ownership and application-window requirements. A project cannot claim both the main and independent-film production credits. See [ESD’s independent-film program](https://esd.ny.gov/new-york-state-independent-film-production-tax-credit-program).
 
+Use qualified costs to choose the pool. Pool 1 covers up to and including $10 million and has approximately $20 million annually. Pool 2 covers higher qualified costs and has approximately $80 million annually. A $12 million film with $9 million of qualified costs belongs in Pool 1. Keep the application receipt, allocation letter and final certificate separate in the financing file.
+
 ## Route to Cash
 
 New York Taxation identifies the production credit as refundable and ties the amount to the allocation certificate. See [Empire State film production credit](https://www.tax.ny.gov/pit/credits/film_prod.htm).
@@ -37,7 +39,11 @@ Map facility days, location days, qualified costs and each bonus separately. Do 
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+[Empire State Development’s independent-film notice](https://esd.ny.gov/new-york-state-independent-film-production-tax-credit-program) reports that 2026 Pool 1 was fully allocated. It lists two 2027 windows, January 11 through April 29 and July 12 through November 12, subject to funds. Each opens at 10 a.m. and closes at 4 p.m. Eastern time. Principal and ongoing photography must begin within 180 days of the initial application. Check the relevant pool again before filing.
+
+Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
 
 ## Report Context
 
@@ -56,5 +62,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

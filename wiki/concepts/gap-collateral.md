@@ -70,6 +70,16 @@ Gap exposure is subject to approved transaction requirements and any applicable 
 
 Under MediaHedge’s current funding policy, gap remains excluded from its institutional segment even when another portion of the same production is eligible. Other funding arrangements require their own approval. Gap can affect transaction pricing, but there is no mechanical fixed uplift: the complete collateral mix, timing, protection and risk analysis inform the recommendation. Cash timing, extensions, losses, [[wiki/concepts/monitoring-and-servicing|servicing]] and actual loan-tape performance determine [[wiki/concepts/financier-return-economics|realized economics]].
 
+## Super Gap and Mezzanine Debt
+
+A financing proposal can describe both the risk of the asset and the order in which creditors get paid. [Blue Rider’s description of its financing work](https://blueriderpictures.com/about/) includes gap, super gap and mezzanine loans. Ask for the calculation and the signed priority terms behind each label.
+
+**Super gap** can describe a larger advance against projected sales of unsold rights. Compare the extra borrowing with the same conservative net sales estimate. **Mezzanine debt** describes a junior position between senior borrowing and equity in the example below. Check payment restrictions, enforcement delays and the rights of each creditor under the [[wiki/glossary|intercreditor agreement]].
+
+Suppose a producer adds a $300,000 junior loan behind the $1.25 million senior gap loan above. If $1.4 million clears and principal ranks senior first, the senior lender receives $1.25 million and the junior lender receives $150,000. The junior shortfall is $150,000 before interest. With only $1 million collected, the junior receives nothing and the senior is still short $250,000.
+
+This alternative changes the financing plan. Identify which equity commitment it replaces or what new cost it funds. Do not count the same unsold rights twice.
+
 ## Diligence Questions
 
 - Does the borrower own the rights, and are the identified territories and media genuinely available?

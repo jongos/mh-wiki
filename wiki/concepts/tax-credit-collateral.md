@@ -20,7 +20,7 @@ A bridge loan can help a producer pay bills while waiting for an incentive. The 
 
 ## U.S. Program Comparisons
 
-Use the [[wiki/syntheses/us-film-tax-incentives|U.S. Incentive Guide]] for eight state profiles and [[wiki/concepts/incentive-monetization|Turning Production Incentives Into Cash]] for refunds, sales, buybacks and grants. Program rates describe earned benefits on eligible expenses; lenders set advance rates separately. Official program facts were checked within each profile’s stated scope on October 6, 2026.
+Use the [[wiki/syntheses/us-film-tax-incentives|U.S. Incentive Guide]] for eight state profiles and [[wiki/concepts/incentive-monetization|Turning Production Incentives Into Cash]] for refunds, sales, buybacks and grants. Program rates describe earned benefits on eligible expenses; lenders set advance rates separately. Each profile separates the October 6, 2026 rate review from the December 19 check of filing or funding conditions.
 
 ## Underwriting Architecture
 

@@ -2,7 +2,7 @@
 title: Georgia Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 2
 publish: true
@@ -31,7 +31,11 @@ Confirm application deadlines against principal photography, claimant identity, 
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The [state’s application guide](https://georgia.org/sites/default/files/2026-10/Understanding_the_Georgia_Film_Tax_Credit_10232026.pdf) sets the earliest filing date at 120 days before principal photography for budgets under $100 million and 180 days for budgets over $100 million. Confirm the category at exactly $100 million. The deadline is seven calendar days after Georgia photography begins. Prepare proof of funding for at least 75% of budgeted costs.
+
+Continue with [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]].
 
 ## Report Context
 
@@ -60,7 +64,7 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->
 
 <!-- Research source basis: [[wiki/sources/filmhedge-private-credit-insights-2022-v2]]. Dated research, not current policy. -->

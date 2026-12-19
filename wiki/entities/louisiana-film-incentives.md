@@ -2,7 +2,7 @@
 title: Louisiana Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -35,7 +35,11 @@ Apply the buyback fraction to the earned credit, not directly to total productio
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The [Revenue Department’s cap notice](https://revenue.louisiana.gov/tax-education-and-faqs/faqs/tax-reform-credits/did-the-motion-picture-production-tax-credit-change/) confirms separate $125 million fiscal-year limits on reservations and claims for the periods above. Ask for the reservation record and the expected claim year separately. Neither ceiling establishes unused capacity.
+
+Continue with [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]].
 
 ## Report Context
 
@@ -54,5 +58,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->

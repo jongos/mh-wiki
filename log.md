@@ -598,3 +598,11 @@ Append-only record. New entries go at the end and use the heading pattern define
 - Updated ten concept leads, glossary, worked synthesis, landscape, home, catalog, generated metadata and two provenance notes. The separate fictional plan reconciles $5.24 million of borrowing and $4.76 million of equity against $10 million of uses. Its week-six shortfall is $240,000. The workbook is unchanged.
 - Recorded issue recommendations in the research backlog. Added a Markdown path check and redaction regression. Kept the historical log and immutable PDFs intact. Corrected report exports, state refreshes and proposed program changes remain open. Reader deployment is separate from GitHub synchronization.
 - Validation during review passed lint with zero errors and warnings and all 15 Windows checks. Final glossary and backlog edits are included in the pre-push lint and GitHub workflow.
+
+## [2026-12-19] maintenance | Publish Collateral Examples and Expand Financing and State Guidance
+
+- Obsidian published the 15 reader changes from 5d0500d. Live audit matched 82 files and 55 routes, exact asset hashes, crawl and browser checks.
+- Reviewed the state and producer guides, report summary, historical program conflicts, WIPO review, protection sources and workbook narrative. Checked the linked state authorities, historical SEC filings and provider terminology. Linked external context separately without changing the raw archive or workbook.
+- Updated the home, six concepts, eight state profiles, three syntheses, generated navigation, catalog, research backlog, contradictions and incentive source note. Added a five-way comparison, staged checklist, draw interruption, currency and release examples, streaming offers, junior and slate recoveries, and a reconciled calendar.
+- December checks cover application and funding constraints. New Mexico’s FY 2027 ceiling is confirmed. California category dates, unused capacity, individual eligibility and queue positions still require direct verification. No universal timing or market rates inferred.
+- Validation passed with 2,009 links, 82 tables, zero lint errors and zero warnings. Checked the hypothetical cash balances and waterfall against the existing narrative. The second release requires its own live audit and recovery verification.

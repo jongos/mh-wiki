@@ -2,7 +2,7 @@
 title: California Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -31,7 +31,11 @@ Build the cash schedule from the actual award and chosen election. A five-year r
 
 ## Program Verification
 
-Official-source review: October 6, 2026. Confirm the project’s allocation, acceptance, cash route and payment schedule. Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
+The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
+
+The [Film Commission’s application instructions](https://film.ca.gov/tax-credit/application/) set a 5 p.m. closing time on the last day of the category window. Selected applicants have three business days to upload supporting documents after notification. Prepare the files before applying. Confirm the 2027 category dates with the Commission before scheduling a shoot.
+
+Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
 
 ## Report Context
 
@@ -50,5 +54,5 @@ Research links checked: 2026-10-07.
 <!--
 ## Source Basis
 
-[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. Current program claims use the primary authorities linked in the text, checked October 6, 2026. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
+[[wiki/sources/filmhedge-us-tax-incentives-2026|FilmHedge 2026 U.S. Incentive Report]] supplies the comparison framework and state profile. The October 6, 2026 baseline and December 19, 2026 planning update use the linked authorities within the scopes stated above. External links are not additional archived raw sources. Diligence implications are analysis, not program rules or MediaHedge approval.
 -->
