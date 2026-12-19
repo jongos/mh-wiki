@@ -2,7 +2,7 @@
 title: Protection Stack
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 11
 publish: true
 description: Explore how collateral diligence, loan sizing, cash control, completion protection, insurance and servicing address different film-finance risks.
@@ -14,7 +14,7 @@ tags:
 
 # Protection Stack
 
-A protection stack combines controls for different risks: unsupported collateral, funding shortfalls, cash diversion, production failure and nonpayment. Match each control to the risk it addresses.
+If a production stops shooting, who can step in? If a buyer fails to pay after delivery, who bears the loss? A protection stack brings together the checks, contracts and coverage that address each risk.
 
 ![[assets/diagrams/protection-stack.svg|Five-layer film-finance protection stack with the distinct risks addressed by each layer]]
 

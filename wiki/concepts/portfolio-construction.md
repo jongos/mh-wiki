@@ -2,7 +2,7 @@
 title: Portfolio Construction
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 8
 publish: true
 description: Learn how film-finance portfolios manage concentration by distributor, incentive program, guarantor, producer, platform, collateral market and collection timing.
@@ -15,7 +15,7 @@ tags:
 
 # Portfolio Construction
 
-Portfolio construction aggregates exposure by common economic failure driver rather than nominal deal count. A collection of sound loans can remain fragile if they depend on the same distributor, incentive program, [[wiki/concepts/completion-protection|completion guarantor]], sales agent, producer, bank, platform, collateral market or collection window.
+Ten films may depend on a single distributor paying on time. Group loans by what could go wrong across several projects at once, including a delay at the same buyer, bank or incentive program.
 
 ![[assets/diagrams/portfolio-concentration-map.svg|Conceptual portfolio map connecting exposure to common economic failure drivers]]
 

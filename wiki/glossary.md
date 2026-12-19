@@ -2,7 +2,7 @@
 title: Film-Finance Glossary
 type: glossary
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 17
 publish: true
 description: Learn the film-finance, private-credit, collateral, production, servicing and return terms used throughout the Media Finance Guide.
@@ -74,6 +74,8 @@ Use this glossary to translate recurring film-finance, credit and servicing term
 **MH Score** - MediaHedge’s rate classification. It classifies the final approved blended interest rate under approved price bands, after the underwriting decision. It does not set the rate and is distinct from the Risk Score and Obligor Score.
 
 **MH Risk Score / Risk Score** - MediaHedge’s transaction-risk assessment. It summarizes the broader transaction risk assessment to inform human underwriting judgment. It does not mechanically set pricing, collateral eligibility, advance rates or approval.
+
+**Obligor** - The party that owes a payment or another duty under an agreement. In a [[wiki/concepts/pre-sales-collateral|pre-sale]], check which legal entity signed the promise to pay.
 
 **Obligor Score** - In MediaHedge’s framework, territory- and legal-entity-specific counterparty guidance used as one input to deal review. A counterparty score alone does not determine approval, interest or MH Score.
 

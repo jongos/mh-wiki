@@ -2,7 +2,7 @@
 title: Media Finance Guide
 type: operations
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 22
 publish: true
 description: "Understand film and television finance: build a finance plan, value collateral, size loans, control cash, manage production risks and measure returns."
@@ -43,7 +43,7 @@ Start with the producer route, follow the worked transaction, then compare the f
 - [[wiki/concepts/international-coproduction|International Coproduction]]
 - [[wiki/concepts/television-and-streaming-finance|Television and Streaming Finance]]
 - [[wiki/concepts/ip-monetization-beyond-screen|Monetizing IP Beyond the Screen]]
-- [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]] — editable cash timing, surplus release and investor recoupment.
+- [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]] — an editable cash schedule and waterfall, plus a separate $10 million plan comparing three loans.
 - [[wiki/syntheses/finance-and-ip-directory|Film Finance and IP Partner Directory]]
 
 ## Questions for Financing Partners

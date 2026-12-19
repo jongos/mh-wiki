@@ -2,7 +2,7 @@
 title: Research Backlog
 type: operations
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 19
 publish: false
 tags:
@@ -116,3 +116,27 @@ Follow-up research: jurisdiction-specific coproduction approvals; detailed resid
 - Expand geographic coverage with verified primary sources; current lenders emphasize U.S./UK project finance. Strategic studio activity is not evidence of an open project-equity fund.
 - Monitor ITVS January 2027 intake, AFS 2027 rounds and SFFILM reopening. Preserve November 15 records as historical evidence.
 - See [[wiki/sources/film-finance-external-directories-contacts-review]] for discovery-list limits.
+
+## GitHub Review — December 19, 2026
+
+Review of the [open issues](https://github.com/jongos/mh-wiki/issues) against the November 18 release and this revision. Recommendations below leave tracker decisions to the owner.
+
+### Fixes and Follow-Up
+
+- **31, 30, 25.** Corrected the provider link. New Markdown checks reject local profile paths and drive file URLs. The append-only log retains one historical line. Two source notes document three broken PDF links. Obtain corrected exports from the publisher and preserve lineage. Public download copies still need comparison.
+- **35, 29.** Highest research priority. Check all eight profiles against dated program notices, with separate dates for availability, application windows, eligibility and payment terms. Use Olsberg SPI and Olffi to find discrepancies. Resolve them against program authorities.
+- **34, 36, 21, 23.** Ten concept introductions revised. The [[wiki/syntheses/film-finance-worked-example#Three Loans on a Separate Film|three-loan comparison]] now links draw timing, delivery, acceptance and collection. Further edits should target undefined terms and specific cash delays. A single calendar covering final distributions would still help.
+- **7, 12, 11, 17, 20.** Glossary entries and template separation are present. Point readers to the existing workbook, waterfall and gap valuation table. A reserve-release sensitivity or a line-by-line sales sheet could add value without another introductory page.
+- **10, 18, 19.** Prior resolution comments predate removal of the public evidence and change notes. Keep the changelog retired. Page Updated records edits only. Put recurring eligibility, pricing and counterparty questions beside the relevant decision in the producer route.
+
+### Editorial Priorities
+
+- **13, 15, 16, 24.** Add a short comparison to the producer route showing who must act, the document needed and the condition for releasing cash. Cross-link existing coverage tables. Prioritize a missed draw after an insured event over another general overview.
+- **14, 22.** Extend the existing timeline with one foreign-currency collection, showing invoice amount, deductions, conversion date, bank credit and remaining balance. Keep the example separate from any observed exchange rate.
+- **37.** First source release financing and the distinction between a streaming license and a cost-plus arrangement. Compare ownership and participation contract by contract. Then cover slate facilities and junior debt with actual priority terms. Music and animation incentives require local program authority.
+- **9, 26, 27, 28.** Use diagrams and misconception notes where readers can confuse distinct steps. A case template should separate production funding, gross receipts and distributions, leaving unavailable amounts unknown. Avoid a chart quota or a real-film case without documented costs and proceeds.
+
+### Pull Requests
+
+- [32](https://github.com/jongos/mh-wiki/pull/32) — Keep the verification method and comparisons. Date each added amount and intake cycle independently. The November 18 Catapult record lists the homepage and contact route only. Use “not found on the reviewed page” when a source is silent.
+- [33](https://github.com/jongos/mh-wiki/pull/33) — Keep the simpler introduction with qualified risk language. Verify the federal update against committee records and both bill histories. The draft describes December 24 in the past on December 19. Check the New York pool rules and handling of exhausted allocations before publication. Regenerate navigation and record the operation.

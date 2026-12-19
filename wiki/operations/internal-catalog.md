@@ -2,7 +2,7 @@
 title: Internal Wiki Catalog
 type: operations
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 31
 publish: false
 tags:
@@ -184,7 +184,7 @@ Reviewed all 39 retained public notes with mojo-language. Removed repetitive pol
 - [[wiki/concepts/international-coproduction|International Coproduction]]
 - [[wiki/concepts/television-and-streaming-finance|Television and Streaming Finance]]
 - [[wiki/concepts/ip-monetization-beyond-screen|Monetizing IP Beyond the Screen]]
-- [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]]
+- [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]] — includes a separate three-loan comparison linked to the collateral pages.
 - [[wiki/syntheses/finance-and-ip-directory|Film Finance and IP Partner Directory]]
 
 Twenty-one scoped primary-source reviews; these are reviewer paraphrases, not full-document archives or independent corroborating studies.

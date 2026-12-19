@@ -2,7 +2,7 @@
 title: Defaults, Workouts and Recoveries
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 5
 publish: true
 description: Explore how lenders diagnose film-finance distress, preserve collateral and claims, govern workouts and select remedies that maximize risk-adjusted recovery.
@@ -15,7 +15,7 @@ tags:
 
 # Defaults, Workouts and Recoveries
 
-A workout is a governed process for diagnosing distress, preserving collateral and claims, and selecting the remedy that maximizes risk-adjusted net present recovery. The response depends on the cause of default; a concession is only one possible remedy.
+When a borrower falls behind, first find out why and protect the lender’s rights. A workout compares ways to recover the money, taking account of costs, delay and the chance that each approach succeeds.
 
 ![[assets/diagrams/workout-decision-path.svg|Conceptual workout decision path from a stress signal through diagnosis, governed execution and recovery accounting]]
 

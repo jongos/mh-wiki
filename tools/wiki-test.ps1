@@ -154,6 +154,17 @@ try {
     }
     Add-TestPass 'published legacy numeric underwriting rails are rejected'
 
+    $localPathVault = Copy-VaultFixture -Name 'local-path-redaction'
+    Set-TestVaultRegistration -RegisteredVault $localPathVault
+    [IO.File]::AppendAllText((Join-Path $localPathVault 'log.md'), "`nC:\Users\sample-private-folder\test`nfile:///D:/sample-private-folder/test`n", $utf8NoBom)
+    $pathLint = Invoke-PowerShellCapture -ScriptPath (Join-Path $localPathVault 'tools\wiki-lint.ps1') -Arguments @('-VaultRoot', $localPathVault)
+    $pathOutput = $pathLint.Output -join "`n"
+    if ($pathLint.ExitCode -eq 0 -or $pathOutput.Contains('sample-private-folder') -or
+        [regex]::Matches($pathOutput, 'Local Windows path in Markdown \(redacted\): log\.md:\d+').Count -ne 2) {
+        throw 'Local path fixture did not reject and redact both paths.'
+    }
+    Add-TestPass 'Markdown profile paths and local file URLs are rejected with redacted locations'
+
     $driftVault = Copy-VaultFixture -Name 'navigation-drift'
     Set-TestVaultRegistration -RegisteredVault $driftVault
     $driftPage = Join-Path $driftVault 'wiki\concepts\loan-sizing.md'

@@ -2,7 +2,7 @@
 title: Tax-Credit Collateral
 type: concept
 status: needs-review
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-09-30
 source_count: 5
 publish: true
@@ -16,7 +16,7 @@ tags:
 
 # Tax-Credit Collateral
 
-A production incentive can support a bridge loan when the project, claimant and expenditures qualify under the governing program and the expected refund, rebate, grant or transferable certificate can be assigned or otherwise captured for the lender. The expected incentive is conditional value until program, audit, filing and realization requirements are satisfied.
+A bridge loan can help a producer pay bills while waiting for an incentive. The lender checks which costs qualify, who can claim the benefit and how the proceeds will reach the repayment account.
 
 ## U.S. Program Comparisons
 
@@ -39,6 +39,14 @@ The lender sets the advance assumption from verified eligible value, timing, ded
 ### Realization
 
 Cost reports track qualified spend during production. Complete the required audits and filings on the program’s timetable, then track certificate issuance and payment. Refund proceeds or certificate-sale proceeds flow to the controlled account and contractual waterfall.
+
+## Worked Example
+
+Assume a fictional program pays 30% of verified costs in cash. A $6 million qualifying spend produces an estimated $1.8 million benefit. A lender advancing 80% of that benefit supplies $1.44 million. If the audit excludes $500,000 of spend, expected proceeds fall to $1.65 million and the same lending formula supports $1.32 million. A loan already drawn in full would exceed that revised limit by $120,000.
+
+The example assumes the refund arrives in month 18 after audit and certification. Check how the production pays interest if the refund slips past maturity.
+
+See how this hypothetical loan fits into [[wiki/syntheses/film-finance-worked-example#Three Loans on a Separate Film|the $10 million financing plan]].
 
 ## Principal Risks
 

@@ -2,7 +2,7 @@
 title: Pre-Sales Collateral
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 5
 publish: true
 description: Understand how executed distribution agreements create minimum-guarantee receivables and how financiers verify, discount and control pre-sales collateral.
@@ -15,14 +15,14 @@ tags:
 
 # Pre-Sales Collateral
 
-A pre-sale is an executed distribution or license agreement made before a project is completed. The distributor commits to a fixed minimum guarantee, commonly payable after conforming delivery and acceptance. For a financier, the relevant asset is the verified net receivable—not the headline deal value.
+In a pre-sale, a distributor signs a contract before the film is finished and promises a minimum payment, called a minimum guarantee (MG). The lender checks how much the buyer will owe after deductions and what the producer must deliver to earn it.
 
 > [!tip] Decision Point
-> A signed contract becomes financeable only after its parties, rights, conditions, delivery path, obligor credit, assignment and collectible amount all survive diligence.
+> A signed contract becomes financeable only after its parties, rights, conditions, delivery path, buyer credit, assignment and collectible amount all survive diligence.
 
 ![[assets/diagrams/repayment-source-map.svg|Conceptual map distinguishing contracted receivables from market-dependent rights and protection sources]]
 
-*Conceptual diagram: a pre-sale is stronger than an estimate because an identified obligor has signed a payment contract, but payment can remain conditional on delivery, acceptance and other terms.*
+*Conceptual diagram: a pre-sale is stronger than an estimate because a named buyer (the [[wiki/glossary|obligor]]) has signed a payment contract, but payment can remain conditional on delivery, acceptance and other terms.*
 
 ## The Bankability Chain
 
@@ -44,6 +44,14 @@ The gross contract amount is not automatically eligible collateral. Underwriting
 | Production | Can the project meet the contract? | [[wiki/concepts/full-financing\|Full Financing]], [[wiki/concepts/completion-protection\|Completion Protection]], budget and schedule controls |
 | Delivery | Are requirements and acceptance standards workable? | Delivery schedule, objective specifications, rejection notice, cure and deemed-acceptance terms |
 | Payment | What net amount is due, when and in which currency? | Acknowledged assignment, no-diversion direction, controlled account and waterfall |
+
+## Worked Example
+
+Two buyers promise $3 million in total. Assume the full amount survives the lender’s checks. At an illustrative 85% advance, the loan is $2.55 million. If $200,000 is subject to setoff, the same calculation gives $2.38 million.
+
+Suppose the producer sends the master in month 8, but one buyer rejects the package because subtitles are missing. That buyer accepts the corrected package in month 9. Its 30-day payment clock starts on acceptance. Check the bank statement in month 10 before recording a collection.
+
+See how this hypothetical loan fits into [[wiki/syntheses/film-finance-worked-example#Three Loans on a Separate Film|the $10 million financing plan]].
 
 ## Diligence Questions
 

@@ -2,7 +2,7 @@
 title: Turning Production Incentives into Cash
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -16,7 +16,7 @@ tags:
 
 # Turning Production Incentives into Cash
 
-An incentive becomes useful financing value only when the production can earn it, document it and collect it through an available legal route. [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]] explains the lender’s claim; this page explains the cash conversion.
+A tax credit on paper cannot pay this week’s crew. Find out who can claim the incentive, how to turn it into cash and when the money will arrive. [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]] explains how a lender evaluates that claim.
 
 ## Five Different Routes
 

@@ -2,7 +2,7 @@
 title: "International Coproduction"
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-11-15
 source_count: 3
 publish: true
@@ -14,7 +14,7 @@ tags:
 
 # International Coproduction
 
-An international coproduction combines producers’ money, services, creative work or market access across countries. The agreement must connect those contributions to ownership, decision rights, delivery and recoupment. Official treaty or convention status follows a separate approval process.
+Producers in different countries can share the cost and work of making a film. Their agreement sets out who owns the rights, makes decisions, delivers the film and gets paid. Official recognition under a treaty or convention requires separate approval.
 
 ## Separate the Commercial Deal from Official Status
 

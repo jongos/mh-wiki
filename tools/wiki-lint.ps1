@@ -500,6 +500,20 @@ foreach ($file in $markdownFiles) {
     $fenceStartLine = 0
     $structureLines = $content -split '\r?\n'
     for ($lineIndex = 0; $lineIndex -lt $structureLines.Count; $lineIndex++) {
+        if ($structureLines[$lineIndex] -match '(?:[a-z]:[\\/]+Users[\\/]+|file:/+[a-z]:/)') {
+            # Preserve only the exact historical line in the append-only log.
+            $legacyLine = $false
+            if ($relative -eq 'log.md' -and $lineIndex -eq 497) {
+                $sha = [Security.Cryptography.SHA256]::Create()
+                try {
+                    $hash = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($structureLines[$lineIndex]))
+                    $legacyLine = [BitConverter]::ToString($hash).Replace('-', '') -eq '336e1c5f518726f52f994f06f01d10207e0531ee662f4e99b9c63dee7988e4a2'
+                } finally { $sha.Dispose() }
+            }
+            if (-not $legacyLine) {
+                $errors.Add("Local Windows path in Markdown (redacted): ${relative}:$($lineIndex + 1)")
+            }
+        }
         if ($structureLines[$lineIndex] -notmatch '^[ \t]*(`{3,}|~{3,})') {
             continue
         }

@@ -2,7 +2,7 @@
 title: Cash Control and Waterfalls
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 6
 publish: true
 description: Learn how payment directions, collection accounts, account control, contractual waterfalls and reconciliation turn proceeds into prioritized loan repayment.
@@ -15,11 +15,11 @@ tags:
 
 # Cash Control and Waterfalls
 
-Cash control is the system that turns a payment obligation into captured and prioritized loan repayment. It combines payer-level directions, independent collection administration, legally effective account control, a contractual waterfall and operational reconciliation.
+Who receives a buyer’s payment and who gets paid first? Follow the payment instructions to the collection account, check who controls it and compare actual transfers with the agreed payment order, called the waterfall.
 
 ![[assets/diagrams/cash-control-flow.svg|Conceptual cash-control flow from payment sources through controlled accounts and the waterfall]]
 
-*Conceptual diagram: payment directions, CAMA administration, account control, the waterfall and reconciliation remain distinct controls.*
+*Conceptual diagram: payment directions, administration under a [[wiki/glossary|collection account management agreement (CAMA)]], account control, the waterfall and reconciliation remain distinct controls.*
 
 ## Components Are Distinct
 

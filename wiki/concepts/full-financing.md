@@ -2,7 +2,7 @@
 title: Full Financing
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 10
 publish: true
 description: Learn why a film or television production must have complete, verified and properly timed sources to cover production, delivery, reserves and contingency.
@@ -14,7 +14,10 @@ tags:
 
 # Full Financing
 
-A production is fully financed when verified and properly timed financing sources plus committed equity cover the complete production and delivery budget, financing costs, required reserves and credible contingency. Both amount and timing matter: funds must be available before payroll, vendors and delivery costs become due.
+Can the production pay every bill when it falls due, from the first payroll through final delivery? A signed loan commitment helps only if the producer can meet the conditions for each draw in time.
+
+> [!tip] Check Both Totals and Dates
+> Include fees, reserves and contingency in the budget. Match verified funding and committed equity to those costs week by week. A negative balance needs a funded solution before work proceeds.
 
 ## Why It Is the First Credit Protection
 

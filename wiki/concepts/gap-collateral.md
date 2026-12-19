@@ -2,7 +2,7 @@
 title: Gap Collateral
 type: concept
 status: needs-review
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-09-30
 source_count: 8
 publish: true
@@ -17,7 +17,7 @@ tags:
 
 # Gap Collateral
 
-Gap financing advances against a discounted portion of the potential value of verified unsold film or television rights before binding licenses exist. The asset is market-dependent rights and future sale proceeds—not cash, a guaranteed sale or a contracted minimum-guarantee receivable.
+A gap loan helps pay for production before all distribution rights have sold. The lender estimates what the remaining rights could earn and lends against part of that value. Until a buyer signs, nobody owes the estimated price.
 
 ![[assets/diagrams/repayment-source-map.svg|Conceptual map distinguishing unsold-rights value from contracted receivables and other repayment sources]]
 
@@ -55,6 +55,14 @@ Do not relabel the take as a supported low case. Test whether the rights can sel
 Maintain one territory-level record from the dated estimate through the signed license and collection. Show unsold territories as unresolved outcomes rather than dropping them from the comparison. Separate price variance, failure to sell, payment delay and deductions. Use those separate measures to update the next valuation.
 
 When a territory sells, remove its value from the unsold-rights schedule before including the resulting receivable. State which deductions are already included in the low case so the advance calculation does not apply them twice. Reconcile any resulting change in loan availability to the [[wiki/concepts/full-financing#Worked Finance Plan|Worked Finance Plan]].
+
+## Worked Example
+
+The sales agent estimates $4 million for territories outside the two signed deals. Assume weaker demand reduces the forecast to $3 million and commissions and expenses take $500,000. The supported low case is $2.5 million. An illustrative advance of half that amount provides $1.25 million.
+
+If only $1 million clears after costs in month 15, the gap loan still has $250,000 of principal outstanding before interest. Check the agreed payment order before assuming another source can cover it.
+
+See how this hypothetical loan fits into [[wiki/syntheses/film-finance-worked-example#Three Loans on a Separate Film|the $10 million financing plan]].
 
 ## Mandate and Policy Application
 

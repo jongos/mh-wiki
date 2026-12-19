@@ -2,7 +2,7 @@
 title: FilmHedge Divergent Correlation 2026
 type: source
 status: current
-updated: 2026-10-07
+updated: 2026-12-19
 as_of: 2026-09-03
 ingested: 2026-10-07
 source_file: "[[raw/sources/filmhedge-divergent-correlation-2026.pdf]]"
@@ -18,6 +18,10 @@ tags:
 ---
 
 # FilmHedge Divergent Correlation 2026
+
+## Contact Link Defect
+
+Two links point to a local file in the retained PDF where a contact address was intended. The December 19, 2026 check covered the archived copy only. Use the publisher’s contact page. Preserve this snapshot and register any corrected export separately with a new hash.
 
 ## Scope and Authority
 

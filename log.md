@@ -590,3 +590,11 @@ Append-only record. New entries go at the end and use the heading pattern define
 - Validation update: semantic review completed; lint passed with zero errors/warnings and all 14 local Windows regressions passed. The sandboxed browser launch failed; the suite passed with host browser access. Obsidian published all 16 selected reader updates (six new pages, nine changed notes and generated navigation). Initial live inventory matches all 82 files with no private/unexpected files; full route/browser audit is in progress.
 
 - Final live audit passed: all 82 deployed files match local SHA-256, all 55 note routes and exact sitemap inventory pass, and reader SEO/search/navigation/mobile interaction checks pass. Recovery milestone: wiki-v1.30-provider-directories; additive archive and GitHub synchronization follow the completed commit.
+
+## [2026-12-19] maintenance | Review Reader Issues and Reconcile Three Loan Examples
+
+- Reviewed 28 open GitHub issues, two proposed changes, the research and contradiction registers, collateral and provider notes, source summaries, the retained contact review and link counts in two research PDFs. Refreshed company context without importing private records.
+- The pre-edit Obsidian audit matched all 82 deployed files and 55 routes, including search, navigation and accessibility checks. The Film Finances link separately returned 404 after redirect. The replacement returned 200.
+- Updated ten concept leads, glossary, worked synthesis, landscape, home, catalog, generated metadata and two provenance notes. The separate fictional plan reconciles $5.24 million of borrowing and $4.76 million of equity against $10 million of uses. Its week-six shortfall is $240,000. The workbook is unchanged.
+- Recorded issue recommendations in the research backlog. Added a Markdown path check and redaction regression. Kept the historical log and immutable PDFs intact. Corrected report exports, state refreshes and proposed program changes remain open. Reader deployment is separate from GitHub synchronization.
+- Validation during review passed lint with zero errors and warnings and all 15 Windows checks. Final glossary and backlog edits are included in the pre-push lint and GitHub workflow.

@@ -2,9 +2,9 @@
 title: "Film Finance Worked Example and Model"
 type: synthesis
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-11-15
-source_count: 3
+source_count: 6
 publish: true
 description: "Follow a hypothetical film from gross funding and weekly production cash through distribution, senior repayment, equity recoupment and downside analysis."
 tags:
@@ -14,7 +14,7 @@ tags:
 
 # Film Finance Worked Example and Model
 
-This hypothetical USD example extends [[wiki/concepts/full-financing|Full Financing]] from closing through investor distributions. It uses one production and one set of assumptions so the finance plan, cash schedule and waterfall reconcile.
+This hypothetical USD example extends [[wiki/concepts/full-financing|Full Financing]] from closing through investor distributions. The workbook follows one production through its finance plan, cash schedule and waterfall. A separate example below compares three ways to borrow against a film’s future receipts.
 
 ## Download and Use the Model
 
@@ -84,12 +84,30 @@ Read [[wiki/concepts/equity-financing-and-recoupment|Equity Recoupment]] and [[w
 
 Links checked: 2026-11-15.
 
+## Three Loans on a Separate Film
+
+This second example uses a $10 million budget and sits outside the Excel model. All amounts, rates and dates are invented for teaching. Each loan relies on a different source of repayment.
+
+| Funding | Calculation | Commitment |
+| --- | --- | ---: |
+| [[wiki/concepts/pre-sales-collateral#Worked Example\|Pre-sales]] | $3 million eligible contracts × 85% | $2,550,000 |
+| [[wiki/concepts/tax-credit-collateral#Worked Example\|Incentive bridge]] | $6 million eligible costs × 30% benefit × 80% advance | $1,440,000 |
+| [[wiki/concepts/gap-collateral#Worked Example\|Gap]] | $2.5 million net low estimate for unsold rights × 50% | $1,250,000 |
+| Equity | Balance after $5.24 million of loans | $4,760,000 |
+| **Total** | **$9 million production and delivery + $600,000 contingency + $400,000 financing costs and reserves** | **$10,000,000** |
+
+**Week 6.** Assume all equity has arrived and the producer has drawn $1 million against pre-sales. Other draws are still conditional. With $6 million due to date, including financing costs and reserves, the production is $240,000 short. It needs an earlier draw, additional cash or an agreed change to the payment schedule.
+
+**Months 9 to 18.** Assume buyer acceptance in month 9 and payment in month 10. The plan targets collections on newly sold rights in month 15 and a refund in month 18. A sale can fall through and a refund can arrive late. Check each receipt against its own loan balance and due date. Counting those receipts again as production funding would double count the loans they repay.
+
 ## Continue Exploring
 
 [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/producer-financing-route|Producer’s Guide]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis
+
+The second illustration applies the mechanics in [[wiki/sources/pre-sales-as-collateral-crash-course]], [[wiki/sources/tax-credit-receivables-as-collateral]] and [[wiki/sources/sales-estimates-and-gap-as-collateral-crash-course]]. Its assumptions are fictional.
 
 [[wiki/sources/why-a-production-must-be-fully-financed]] · [[wiki/sources/cama-account-control-and-collection-waterfalls]] · [[wiki/sources/where-the-financiers-return-comes-from]]
 -->
