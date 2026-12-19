@@ -33,9 +33,13 @@ Separate resident and nonresident labor, approved vendors, locations and the sta
 
 The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
 
-The state now identifies the FY 2027 cap. For a projected refund, obtain the latest amounts claimed and paid, check whether partner rules apply and confirm the production’s position in the payment queue. The published ceiling alone cannot establish the balance still available.
+Check the latest agency worksheet and the treatment of the claimant before forecasting a refund.
 
 Continue with [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]].
+
+The [agency’s FY 2027 worksheet](https://www.tax.newmexico.gov/tax-professionals/wp-content/uploads/sites/6/2026/11/Film-Credits-FY27.xlsx) shows $10,034,811.05 claimed and paid against the cap through October 2026. That left **$139,965,188.95 at that cutoff**. The separate $5,431,149.06 partner category was outside the cap. Later months were blank, so the October balance cannot establish December availability or a project’s place in line.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
 
 ## Report Context
 

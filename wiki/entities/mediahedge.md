@@ -2,7 +2,7 @@
 title: MediaHedge
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 16
 publish: true
 description: Learn about MediaHedge and FilmHedge, the publishers of this guide, and how their origination, underwriting and servicing roles relate to film finance.
@@ -60,7 +60,7 @@ In a forward-flow relationship, MediaHedge handles routine eligible execution wi
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/overview|How the Model Works]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Who Controls What|Financing Roles]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/overview|How the Model Works]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

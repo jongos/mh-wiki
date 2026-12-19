@@ -2,7 +2,7 @@
 title: "Film and TV Finance Lenders — Contact Review"
 type: source
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 1
 publish: false
 source_kind: external-source-review
@@ -29,6 +29,8 @@ Supports the attributed directory entries and public inquiry routes. Does not es
 ## Verification and Provenance
 
 Scoped review: November 18, 2026. Publication and legal effective dates are unspecified unless the record expressly states one. A current review date is not a policy-effective date. The hash identifies this limited research record only. It is not a full publisher snapshot or independent corroboration of earlier reviews. One bundled raw record is counted, not one source per organization.
+
+The December 19, 2026 comparison uses the program and lender pages linked in the reader table for individually dated terms. These later checks do not change the scope or count of the retained November contact record.
 
 ## Related Pages
 

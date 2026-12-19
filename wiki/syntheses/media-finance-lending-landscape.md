@@ -95,7 +95,7 @@ Production insurance and completion support can preserve financeability, but nei
 
 This capability map uses provider descriptions checked August 10, 2026. For provider selection, confirm ownership, licensing, product availability, capacity, financial strength and underwriting appetite. Match the legal entity and its signed instruments to the exposure and remedy.
 
-Links checked: 2026-08-10. On 2026-09-30, the dead Intectus completion-bond reference was removed; its current homepage did not verify that offering. Other provider links have not been revalidated as part of this targeted correction.
+Links checked: 2026-08-10. On 2026-09-30, the dead Intectus completion-bond reference was removed; its current homepage did not verify that offering. On December 19, 2026, the Film Finances link was corrected to its working homepage. These checks did not cover all providers.
 
 ## Analysis and Inference
 
@@ -117,7 +117,7 @@ For equity and strategic investors, grant programs, fiscal sponsors, public fund
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier's Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/concepts/protection-stack|Protection Stack]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Who Controls What|Who Controls What]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier's Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/concepts/protection-stack|Protection Stack]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

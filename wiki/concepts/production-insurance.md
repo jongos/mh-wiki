@@ -2,7 +2,7 @@
 title: Production Insurance
 type: concept
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 6
 publish: true
 description: Learn how film-production insurance transfers defined casualty, personnel, liability and specialty risks without becoming a completion or repayment guaranty.
@@ -52,7 +52,7 @@ Production insurance sits within the [[wiki/concepts/protection-stack|Protection
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/media-finance-lending-landscape|Market Landscape]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#A Flood Before the Next Draw|Insurance and the Next Draw]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/media-finance-lending-landscape|Market Landscape]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

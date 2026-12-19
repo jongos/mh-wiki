@@ -2,8 +2,8 @@
 title: Proposed Federal Film and Television Credit
 type: concept
 status: current
-updated: 2026-11-15
-as_of: 2026-11-15
+updated: 2026-12-19
+as_of: 2026-12-19
 source_count: 4
 publish: true
 description: Read the introduced federal film and television credit proposal, its eligibility tests, rates, transfer provisions and limits. It is not enacted law.
@@ -16,16 +16,18 @@ tags:
 
 H.R. 10582 and S. 5552 would create an American film and television production credit under a new §45BB. Both bills remain introduced. Existing [[wiki/concepts/section-168k-film-tv-deductions|Section 168(k) Deductions]] and state programs in the [[wiki/syntheses/us-film-tax-incentives|U.S. Incentive Guide]] have separate rules.
 
-Official bill-status review: November 15, 2026. Both bills remain at their initial committee referrals. Exclude the proposed credit from committed production financing.
+Official bill-status review: December 19, 2026. Both bills remain at their initial committee referrals. Exclude the proposed credit from committed production financing.
 
 ## Legislative Status and Compared Texts
 
-| Bill | Version Reviewed | Latest Action Observed on November 15, 2026 |
+| Bill | Version Reviewed | Latest Action Observed on December 19, 2026 |
 | --- | --- | --- |
 | [H.R. 10582](https://www.congress.gov/bill/119th-congress/house-bill/10582) | Introduced in House, September 24, 2026 | Referred to House Ways and Means, September 24, 2026; status Introduced. |
 | [S. 5552](https://www.congress.gov/bill/119th-congress/senate-bill/5552) | Introduced in Senate, September 24, 2026 | Read twice and referred to Senate Finance, September 24, 2026; status Introduced. |
 
 Both bills are titled the Motion Picture, Television, and Entertainment Revitalization Act. The [House text](https://www.govinfo.gov/content/pkg/BILLS-119hr10582ih/xhtml/BILLS-119hr10582ih.html) and [Senate text](https://www.govinfo.gov/content/pkg/BILLS-119s5552is/xhtml/BILLS-119s5552is.html) share the reviewed provisions, rates and thresholds, with minor wording differences. The Senate omits two articles and the word “by” in the effective-date clause, and capitalizes “To” in the transfer heading. Both contain drafting errors discussed below.
+
+The [House Ways and Means Committee](https://waysandmeans.house.gov/event/full-committee-hearing-on-tax-policy-and-the-american-film-and-television-industries/) held a hearing on film and television tax policy on December 10, 2026. Its [advisory](https://waysandmeans.house.gov/wp-content/uploads/2026/12/ADVISORY_Full-Committee_December-10.pdf) sets close of business on December 24, 2026 for written submissions. That deadline concerns the hearing record. It does not create an application window or authorize a credit.
 
 ## Who and What Would Qualify
 
@@ -95,13 +97,13 @@ Adding $400,000 to a deduction calculated on the unchanged $5 million would over
 
 Follow the linked bill records for committee action, amended text, passage by both chambers and enactment. After enactment, check the actual effective date, Treasury rules, elections and administrative process before updating funding assumptions. An introduced effective date and additional cosponsors do not create a legal entitlement.
 
-The November 15 review of official GovInfo bill-status files shows one introduced text version for each bill and the September 24 committee referrals as their latest legislative actions. [House status data](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10582.xml) and [Senate status data](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5552.xml) provide the source records.
+The December 19 review of GovInfo found the September 24 committee referrals as the latest actions in the House record updated December 18 and the Senate record updated November 13. [House status data](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10582.xml) and [Senate status data](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5552.xml) provide the source records.
 
 ## Analysis and Inference
 
 Keep the proposal in a labeled upside scenario. Record zero committed proceeds until an enacted entitlement and transaction-specific evidence support them. Review completion, ownership, compensation records, applicable elections, transfer execution, basis effects and cash timing. Use [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]], [[wiki/concepts/incentive-monetization|Incentive Monetization]] and [[wiki/concepts/full-financing|Full Financing]] to distinguish legal benefit, collectible cash and committed funding.
 
-Links checked: 2026-11-15.
+Links checked: 2026-12-19 for bill actions and hearing materials. The text comparison below the status table dates to November 15, 2026.
 
 The [[wiki/syntheses/film-finance-worked-example|Worked Example and Downloadable Model]] separates committed production funding from tax scenarios.
 

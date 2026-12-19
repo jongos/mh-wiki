@@ -38,6 +38,10 @@ The [Massachusetts Film Office](https://mafilm.org/tax-incentives/) lists no ann
 
 Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
 
+There is no annual allocation pool to check under the film office guidance. For a 2027 production, obtain the applicable year’s filing instructions and keep the records supporting each expense category.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
+
 ## Report Context
 
 ![[assets/research/massachusetts-incentive-region.png|FilmHedge regional snapshot locating Massachusetts and summarizing its incentive cash route alongside neighboring programs]]

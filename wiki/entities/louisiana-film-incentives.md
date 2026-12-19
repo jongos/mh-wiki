@@ -41,6 +41,10 @@ The [Revenue Department’s cap notice](https://revenue.louisiana.gov/tax-educat
 
 Continue with [[wiki/concepts/monitoring-and-servicing|Monitoring and Servicing]].
 
+For a 2027 filing, confirm both the reservation year and the fiscal year of the proposed redemption with the agencies. No unused balance was established in this review.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
+
 ## Report Context
 
 ![[assets/research/louisiana-incentive-region.png|FilmHedge regional snapshot locating Louisiana and summarizing its incentive cash route alongside neighboring programs]]

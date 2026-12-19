@@ -6,7 +6,7 @@ updated: 2026-12-19
 as_of: 2026-09-03
 ingested: 2026-10-07
 source_file: "[[raw/sources/filmhedge-private-credit-insights-2026.pdf]]"
-source_hash: A3BF68493E30640E57BD9980BF0F2EC4C6273835800E0570A9AB55FF2F9B3B58
+source_hash: C1A33D1CBA977168E8C4EE9D88C9FBD0F4B9DC20A3FB76C2C950993B4372A86D
 source_kind: publisher-research
 authority: publisher-research-not-independent-validation
 source_count: 1
@@ -19,9 +19,9 @@ tags:
 
 # FilmHedge Private Credit Insights 2026
 
-## Contact Link Defect
+## Contact Link Correction
 
-One link points to a local file in the retained PDF where a contact address was intended. The December 19, 2026 check covered the archived copy only. Use the publisher’s contact page. Preserve this snapshot and register any corrected export separately with a new hash.
+On December 19, 2026, the owner authorized a limited correction to the public repository copy. On page 29 the contact links now open the printed email addresses. All page renders and other link destinations matched the prior version. The original remains in Git at b26b66a with SHA-256 A3BF68493E30640E57BD9980BF0F2EC4C6273835800E0570A9AB55FF2F9B3B58. This repair adds no independent evidence and does not change the publisher’s separate downloads.
 
 ## Scope and Authority
 
@@ -41,7 +41,7 @@ Full extracted text, material tables, notes, appendices and selected reused imag
 
 ## Provenance and Reuse
 
-Immutable snapshot: [[raw/sources/filmhedge-private-credit-insights-2026.pdf]]. SHA-256: `A3BF68493E30640E57BD9980BF0F2EC4C6273835800E0570A9AB55FF2F9B3B58`. The owner requested research references and relevant report imagery for this wiki. Only original FilmHedge explanatory/research figures are reused, with source-specific captions. Public reading links preserve the publisher download route; source PDFs remain excluded from Obsidian Publish but tracked in the intentionally public repository.
+Immutable snapshot: [[raw/sources/filmhedge-private-credit-insights-2026.pdf]]. SHA-256: `C1A33D1CBA977168E8C4EE9D88C9FBD0F4B9DC20A3FB76C2C950993B4372A86D`. The owner requested research references and relevant report imagery for this wiki. Only original FilmHedge explanatory/research figures are reused, with source-specific captions. Public reading links preserve the publisher download route; source PDFs remain excluded from Obsidian Publish but tracked in the intentionally public repository.
 
 ## Related Pages
 

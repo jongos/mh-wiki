@@ -1,7 +1,7 @@
 ---
 title: California Film and Television Incentives
 type: entity
-status: current
+status: needs-review
 updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
@@ -33,9 +33,13 @@ Build the cash schedule from the actual award and chosen election. A five-year r
 
 The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 review focused on filing or funding conditions.
 
-The [Film Commission’s application instructions](https://film.ca.gov/tax-credit/application/) set a 5 p.m. closing time on the last day of the category window. Selected applicants have three business days to upload supporting documents after notification. Prepare the files before applying. Confirm the 2027 category dates with the Commission before scheduling a shoot.
+The [Film Commission’s application instructions](https://film.ca.gov/tax-credit/application/) set a 5 p.m. closing time on the last day of the category window. Selected applicants have three business days to upload supporting documents after notification. Prepare the files before applying.
 
 Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
+
+For 2027 the [Commission’s application calendar](https://film.ca.gov/tax-credit/application/) lists January 11–13 and May 3–5 for feature films and recurring television. Recurring series also have March 8–10 and April 5–7 windows. Entry 5 lists February 8–10 but its opening line refers to March 8–10. Confirm the February dates directly before relying on them. New and relocating series should check for the separate funding announcement expected in early February.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
 
 ## Report Context
 

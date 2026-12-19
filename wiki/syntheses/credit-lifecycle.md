@@ -2,7 +2,7 @@
 title: Film-Finance Credit Lifecycle
 type: synthesis
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 17
 publish: true
 description: Follow the film-finance credit lifecycle from screening and underwriting through closing, funding, production, servicing, recovery and portfolio reporting.
@@ -19,6 +19,8 @@ Follow a financing from screening through repayment or recovery. At each stage, 
 ![[assets/diagrams/credit-journey.svg|Seven-stage film-finance credit lifecycle from full financing through portfolio reporting]]
 
 *Conceptual diagram: the lifecycle is iterative, and each state change must update value, cash timing, decision rights and expected return.*
+
+Follow [[wiki/syntheses/one-film-from-term-sheet-to-final-payment|One Film from Term Sheet to Final Payment]] to see what happens when a set floods and a buyer rejects delivery.
 
 ## Screening and Indicative Terms
 

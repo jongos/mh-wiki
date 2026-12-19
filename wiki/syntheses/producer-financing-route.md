@@ -16,6 +16,14 @@ tags:
 
 Build the package around three questions: what will the production cost, who supplies the cash, and how will each funder receive its agreed return? Keep the creative package, commercial evidence and financial schedules aligned as the project develops.
 
+## Questions Before You Apply
+
+**Can you finance my film?** This guide cannot approve a project. Start with [[wiki/concepts/full-financing|Full Financing]] to show how the production will reach delivery.
+
+**What rate will I pay?** Only a lender can quote terms. [[wiki/concepts/loan-sizing|Loan Sizing]] explains how much a transaction can support, and [[wiki/concepts/financier-return-economics|Return Economics]] explains how fees and payment dates affect the result.
+
+**Is this distributor approved?** A directory entry gives no approval. Check the exact buyer, territory and payment conditions with the lender using [[wiki/concepts/pre-sales-collateral|Pre-Sales Collateral]].
+
 ## Develop and Package the Project
 
 Establish the producer and production entity, script or documentary treatment, director, key attachments and [[wiki/concepts/chain-of-title-and-rights|Rights Record]]. Explain the audience, release strategy and relevant comparable projects. Identify which attachments are signed, conditional or still proposed.
@@ -64,6 +72,26 @@ Keep a dated index with current versions of company records, rights agreements, 
 | Collection and payoff | Collection manager supplies statements and bank receipts. Servicer supplies payoff and release records. | Do actual deposits and allocations match each party’s entitlement? |
 
 If a damaged set stops filming, the producer should document the loss, give required notices and update the schedule and cost to finish. Check [[wiki/concepts/production-insurance|production insurance]] for covered loss and the [[wiki/concepts/completion-protection|completion guaranty]] for completion remedies. The lender still needs a draw decision. Identify who will fund repairs before any claim payment arrives.
+
+### What Each Document Can Establish
+
+| When | Document | What It Shows | What Still Needs Proof |
+| --- | --- | --- | --- |
+| Before sizing | Chain of title | How rights passed to the producer | Restrictions on a particular sale or pledge |
+| Before sizing | Budget | Expected costs | Committed funding for every cost |
+| Before sizing | Weekly cash flow | When money is needed | Actual deposits and draw eligibility |
+| Before sizing | Signed license | Buyer, grant and payment conditions | Acceptance and the buyer’s ability to pay |
+| Before sizing | Sales estimate | Possible value of unsold rights | A binding sale or collection |
+| Before sizing | Incentive application | Costs and benefits claimed | Final approval and cash date |
+| Signing | Insurance policies | Covered events, limits and exclusions | Whether a particular loss will be paid |
+| Signing | Completion agreement | Delivery obligations and available remedies | Payment of a distributor’s invoice |
+| Signing | Assignment notice | Where the payer was instructed to send money | Receipt, acknowledgment and compliance |
+| Signing | Collection agreement | How the manager should divide receipts | Bank control and actual receipt of funds |
+| Production | Cost report and draw request | Spending to date and revised cash need | Draw approval and enough cash to finish |
+| Delivery | Buyer acceptance | A milestone under one license | Settlement of the invoice |
+| Collection | Servicing report and bank statement | Posted payments and reported balances | Correct allocation, payoff and release authority |
+
+See the [[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Who Controls What|role map]] and the [[wiki/syntheses/one-film-from-term-sheet-to-final-payment#A Flood Before the Next Draw|interrupted draw example]].
 
 ## Confirm Funding Before Production and Each Draw
 

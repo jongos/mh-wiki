@@ -52,6 +52,20 @@ Test intermediary continuity. Map who holds money at each stage, what evidence d
 
 Test access to bank statements, reconciliation data, payer contacts and replacement instructions before an interruption occurs.
 
+## Who Gets the Next Dollar
+
+These invented amounts illustrate payment order only. Assume a separate agreement for a fictional $100 deposit. The [[wiki/glossary|holdback]] stays in the account until a dispute is resolved.
+
+| Step | Amount Set Aside or Paid | Still Available |
+| --- | ---: | ---: |
+| Reserve the disputed amount | $12 | $88 |
+| Repay senior principal | $70 | $18 |
+| Pay senior interest | $6 | $12 |
+| Pay administration fees | $4 | $8 |
+| Release the balance to investors | $8 | $0 |
+
+The bank still holds $12. If the full holdback is released to investors later, their total becomes $20. If the dispute consumes it, they keep $8. No earlier tier gets paid twice. The [[wiki/syntheses/film-finance-worked-example|worked model]] uses a different fee order.
+
 ## Failure Modes
 
 Obligors may retain setoff, withholding or deduction rights. Manager exculpation, bank liens, FX, sanctions screening, chargebacks, cyber events and dormant-account rules can delay cash. A CAMA does not automatically create Article 9 control, and legal control without correct payer onboarding does not ensure that money enters the account. Broad senior deductions or third-party claims can leak value before debt service.
@@ -64,7 +78,7 @@ The [[wiki/syntheses/film-finance-worked-example|Worked Example]] carries collec
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Who Controls What|Who Controls What]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

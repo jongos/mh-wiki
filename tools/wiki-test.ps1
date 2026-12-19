@@ -165,6 +165,19 @@ try {
     }
     Add-TestPass 'Markdown profile paths and local file URLs are rejected with redacted locations'
 
+    $providerVault = Copy-VaultFixture -Name 'dead-provider-link'
+    Set-TestVaultRegistration -RegisteredVault $providerVault
+    $providerPage = Join-Path $providerVault 'wiki\syntheses\film-tv-lenders.md'
+    $providerText = [IO.File]::ReadAllText($providerPage).Replace('| Listing Checked |', '| Date |')
+    $providerText += [Environment]::NewLine + '[Broken provider](https://www.filmfinances.com/about)' + [Environment]::NewLine
+    [IO.File]::WriteAllText($providerPage, $providerText, $utf8NoBom)
+    $providerLint = Invoke-PowerShellCapture -ScriptPath (Join-Path $providerVault 'tools\wiki-lint.ps1') -Arguments @('-VaultRoot', $providerVault)
+    $providerOutput = $providerLint.Output -join ' '
+    if ($providerLint.ExitCode -eq 0 -or $providerOutput -notmatch 'Retired Film Finances URL' -or $providerOutput -notmatch 'Missing listing check column') {
+        throw 'Provider fixture did not reject both the dead link and missing listing check column.'
+    }
+    Add-TestPass 'retired provider URL and missing directory verification column rejected'
+
     $driftVault = Copy-VaultFixture -Name 'navigation-drift'
     Set-TestVaultRegistration -RegisteredVault $driftVault
     $driftPage = Join-Path $driftVault 'wiki\concepts\loan-sizing.md'

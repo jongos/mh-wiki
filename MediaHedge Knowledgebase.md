@@ -20,6 +20,8 @@ Start with your question and follow the links for more detail.
 
 ## Start Here
 
+[[wiki/syntheses/producer-financing-route#Questions Before You Apply|Questions Before You Apply]] · [[wiki/syntheses/financier-diligence-route#What Still Needs a Decision|What Still Needs a Decision]]
+
 - **New to Film Finance?** Begin with [[wiki/overview|How the Lending Model Works]], keep the [[wiki/glossary|Plain-English Glossary]] nearby, then explore the [[wiki/syntheses/repayment-and-risk-map|Repayment and Risk Map]].
 - **Evaluating a Financing?** Follow the eight questions in the [[wiki/syntheses/financier-diligence-route|Financier's Guide]].
 - **Closing or Production Counsel?** Follow the [[wiki/concepts/security-package|Security Package]], [[wiki/concepts/cash-control-and-waterfalls|Cash Control]] and [[wiki/concepts/forward-flow-governance|Financing-Partner Governance]] trail.
@@ -43,6 +45,7 @@ Start with the producer route, follow the worked transaction, then compare the f
 - [[wiki/concepts/international-coproduction|International Coproduction]]
 - [[wiki/concepts/television-and-streaming-finance|Television and Streaming Finance]] — compare two offers for the same season.
 - [[wiki/concepts/ip-monetization-beyond-screen|Monetizing IP Beyond the Screen]]
+- [[wiki/syntheses/one-film-from-term-sheet-to-final-payment|One Film from Term Sheet to Final Payment]] — a fictional walkthrough of the people, documents and cash decisions.
 - [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]] — an editable model, collection calendar and waterfall, plus a separate $10 million plan comparing three loans.
 - [[wiki/syntheses/finance-and-ip-directory|Film Finance and IP Partner Directory]]
 

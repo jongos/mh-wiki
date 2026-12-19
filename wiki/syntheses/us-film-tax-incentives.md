@@ -46,6 +46,12 @@ These are selected gross rates on different expense bases, before monetization a
 
 For every location, put the filing deadline, expected decision, earliest eligible spend, audit, certificate and cash receipt on separate lines of the production schedule. Record who can confirm each date.
 
+### Which Dates Can Support a Cash Forecast?
+
+The [California calendar](https://film.ca.gov/tax-credit/application/) separates film and recurring series windows. Confirm the conflicting February entry. [New York](https://esd.ny.gov/new-york-state-independent-film-production-tax-credit-program) lists two independent-film windows in 2027, subject to funds. The [New Mexico worksheet](https://www.tax.newmexico.gov/tax-professionals/wp-content/uploads/sites/6/2026/11/Film-Credits-FY27.xlsx) shows capacity through October 2026 only. Record the date of the balance separately from the date you looked it up.
+
+All eight programs appear as credits in the [November 2026–April 2027 Olsberg SPI index](https://www.o-spi.com/global-incentives-index). The comparison checked program identity and instrument type on December 19. The index does not establish a reservation. A transferable credit and a refundable credit can require very different cash schedules.
+
 ## Build a Comparable Location Budget
 
 1. **Identify the route and applicant.** Match project type, claimant ownership, production dates and the required application window.

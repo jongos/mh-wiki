@@ -2,7 +2,7 @@
 title: Monitoring and Servicing
 type: concept
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 9
 publish: true
 description: See how active servicing tracks production progress, collateral, cash, covenants and recovery timing while escalating material variances for decision.
@@ -58,7 +58,7 @@ Research links checked: 2026-10-07.
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#A Flood Before the Next Draw|A Draw After a Loss]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

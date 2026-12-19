@@ -80,3 +80,7 @@ When a true conflict appears, add a row with both source links, dates, scope, af
 - ITVS: November 15 review described displayed rounds as closed; November 18 Get Funded page announces a January 4, 2027 Independent Lens Production Call while other routes remain closed. Updated the hub and new grants directory; historical raw record preserved. This is a dated program update, not a same-date contradiction.
 - External directory category labels are not adopted as provider mandates. BondIt explicitly describes debt and excludes completion-guarantor status; no bond-company entry was created for it.
 - Media Guarantors website redirects to FFI. Grouped the accessible platform rather than counting a separate provider; issuer identity still requires transaction documents.
+
+## December 19, 2026 Calendar and Capacity Review
+
+California Film Commission application 5 uses February 8–10, 2027 in its event dates and application field but March 8–10 in the opening line. Application 6 independently lists March 8–10. [[wiki/entities/california-film-incentives|California]] retains the conflict pending agency clarification. The [[wiki/entities/new-mexico-film-incentives|New Mexico]] FY27 worksheet has figures through October only. Its historical remaining balance cannot be read as live availability.

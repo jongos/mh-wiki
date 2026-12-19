@@ -2,7 +2,7 @@
 title: Raw Source Manifest
 type: operations
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 59
 publish: false
 tags:
@@ -37,8 +37,8 @@ Canonical ingestion snapshots. SHA-256 identifies the exact binary reviewed duri
 | [[raw/sources/FilmHedge_Tax_Incentives_2026_10_06_final.docx\|FilmHedge U.S. Tax Incentives Report 2026]] | `A504786268256FD74011359D1931E8BCB533BAB2321EBA4668AA42AF34388BDB` | ingested - secondary research, primary review scoped | [[wiki/sources/filmhedge-us-tax-incentives-2026]] |
 | [[raw/sources/filmhedge-private-credit-insights-2022-v2.pdf\|FilmHedge Private Credit Insights 2022 - Revised Edition]] | `1431DF52BE141DE42F1B37637C2E31F156EED7025DD55BE705427A571232986E` | ingested - dated publisher research | [[wiki/sources/filmhedge-private-credit-insights-2022-v2]] |
 | [[raw/sources/filmhedge-private-credit-insights-2023-v2.pdf\|FilmHedge Private Credit Insights 2023 - Revised Edition]] | `5A9D6A18FF6641859218CEEDDBD40C486CD5295A0DD39A369FA60AB93597A37E` | ingested - dated publisher research | [[wiki/sources/filmhedge-private-credit-insights-2023-v2]] |
-| [[raw/sources/filmhedge-divergent-correlation-2026.pdf\|FilmHedge Divergent Correlation 2026]] | `3A45F2E0B4758E1AB021DEF89B2550D28A92D837B0075C34892FA45F6B6E5F14` | ingested - dated publisher research | [[wiki/sources/filmhedge-divergent-correlation-2026]] |
-| [[raw/sources/filmhedge-private-credit-insights-2026.pdf\|FilmHedge Private Credit Insights 2026]] | `A3BF68493E30640E57BD9980BF0F2EC4C6273835800E0570A9AB55FF2F9B3B58` | ingested - dated publisher research | [[wiki/sources/filmhedge-private-credit-insights-2026]] |
+| [[raw/sources/filmhedge-divergent-correlation-2026.pdf\|FilmHedge Divergent Correlation 2026]] | `B893639326F2938CEFBDB767CBE25E47DF0638C3A9814E6C0CE9E1AB997DD5A0` | ingested - dated publisher research | [[wiki/sources/filmhedge-divergent-correlation-2026]] |
+| [[raw/sources/filmhedge-private-credit-insights-2026.pdf\|FilmHedge Private Credit Insights 2026]] | `C1A33D1CBA977168E8C4EE9D88C9FBD0F4B9DC20A3FB76C2C950993B4372A86D` | ingested - dated publisher research | [[wiki/sources/filmhedge-private-credit-insights-2026]] |
 | [[raw/sources/usc-168-2026-11-04.html\|Official IRC Section 168 Snapshot]] | `AFAD197277B69DA10B292969271C3D5F3D3425BD4FA55B03AA19F7BB5169A036` | ingested - unpublished federal draft evidence | [[wiki/sources/irc-section-168-official]] |
 | [[raw/sources/usc-181-2026-11-04.html\|Official IRC Section 181 Snapshot]] | `8A630D0467B59046896D4231FCDAA67D5F15534FDCF4FB9AE8750C97F1EC06C8` | ingested - unpublished federal draft evidence | [[wiki/sources/irc-section-181-official]] |
 | [[raw/sources/irs-irb-2026-06-2026-11-04.html\|IRS Notice 2026-11]] | `2AA5E729E74274AFD7C203E0E57803E1A7F3556575D01EBF6D2674D40468AA1C` | ingested - unpublished federal draft evidence | [[wiki/sources/irs-notice-2026-11]] |

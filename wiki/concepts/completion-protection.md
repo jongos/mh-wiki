@@ -2,7 +2,7 @@
 title: Completion Protection
 type: concept
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 5
 publish: true
 description: Understand how completion bonds and guaranties support production and delivery, what remedies they may provide and why they do not guarantee loan repayment.
@@ -76,7 +76,7 @@ Screen Australia's [Terms of Trade](https://www.screenaustralia.gov.au/doing-bus
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier's Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/concepts/protection-stack|Protection Stack]] · [[wiki/concepts/surety-credit-protection|Surety and Credit Protection]] · [[wiki/syntheses/media-finance-lending-landscape|Market Landscape]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#A Flood Before the Next Draw|Insurance and the Next Draw]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier's Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/concepts/protection-stack|Protection Stack]] · [[wiki/concepts/surety-credit-protection|Surety and Credit Protection]] · [[wiki/syntheses/media-finance-lending-landscape|Market Landscape]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

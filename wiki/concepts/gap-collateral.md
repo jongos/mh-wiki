@@ -99,7 +99,7 @@ Screen Australia's [Market and Audience Insights](https://www.screenaustralia.go
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier's Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/repayment-and-risk-map|Repayment and Risk Map]] · [[wiki/concepts/pre-sales-collateral|Pre-Sales Collateral]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Read the Sales Estimate|Reading a Sales Estimate]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier's Guide]] · [[wiki/syntheses/credit-lifecycle|Credit Lifecycle]] · [[wiki/syntheses/repayment-and-risk-map|Repayment and Risk Map]] · [[wiki/concepts/pre-sales-collateral|Pre-Sales Collateral]] · [[wiki/syntheses/site-navigator|Site Navigator]]
 
 <!--
 ## Source Basis

@@ -45,6 +45,10 @@ The October 6, 2026 profile covers rates and eligibility. The December 19, 2026 
 
 Continue with [[wiki/concepts/incentive-monetization|Incentive Monetization]].
 
+The 2026 notice lists a September 16 reopening for Pool 2, subject to funds. Neither that notice nor the 2027 calendar establishes an uncommitted balance today. Obtain current availability from the agency for the pool selected by qualified costs.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
+
 ## Report Context
 
 ![[assets/research/new-york-incentive-region.png|FilmHedge regional snapshot locating New York and summarizing its incentive cash route alongside neighboring programs]]

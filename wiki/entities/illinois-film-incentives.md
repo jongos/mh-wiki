@@ -37,6 +37,10 @@ The [film office’s filing checklist and FAQ](https://dceo.illinois.gov/whyilli
 
 Continue with [[wiki/concepts/incentive-monetization|Cash Routes]].
 
+For a 2027 shoot, plan around the filing lead time and the review of qualifying payroll. There is no statewide pool balance to reserve under the cited guidance.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
+
 ## Report Context
 
 ![[assets/research/illinois-incentive-region.png|FilmHedge regional snapshot locating Illinois and summarizing its incentive cash route alongside neighboring programs]]

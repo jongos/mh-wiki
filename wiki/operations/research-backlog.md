@@ -146,3 +146,9 @@ Review of the [open issues](https://github.com/jongos/mh-wiki/issues) against th
 - Issues 14–16 and 21–24 now have practical examples in the producer guide, worked model narrative and pre-sales guide. The calendar and currency scenario are editorial assumptions. No workbook inputs changed.
 - Issue 37 now covers release lending, streaming offers, super gap, junior priority and slate facilities. Music and animation program details require separate jurisdiction-specific research.
 - Issue 35 now has a scoped eight-state authority check. Keep California dates and live balances open pending dated agency notices. Confirm project-specific payroll treatment, eligibility and payment timing before relying on any schedule. The application check does not refresh every historical rate or report illustration.
+
+## December 19, 2026 Release Follow-Up
+
+- Confirm California application 5 with the Commission. Check the New Mexico FY27 worksheet for newer monthly entries, and ask the relevant agencies for remaining capacity before relying on a pool. Olsberg SPI’s November 2026–April 2027 edition matched all eight program types. Olffi’s public overview did not establish individual state entries. A separate comparison remains open.
+- Two repository PDF copies now have corrected email links under the owner’s limited exception. Original hashes and source commit are on their notes. Publisher landing pages did not expose directly verifiable PDF bytes in this review.
+- Provider listings distinguish contact dates from terms reviews. Recheck call deadlines and amounts at the linked sources before reuse. Monitor both federal bills for new actions after the December 19 review.

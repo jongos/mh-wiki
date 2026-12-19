@@ -2,7 +2,7 @@
 title: Site Navigator
 type: synthesis
 status: current
-updated: 2026-11-18
+updated: 2026-12-19
 source_count: 0
 publish: true
 description: Navigate the Media Finance Guide as a connected map of financeability, collateral, control, protection, servicing, recovery and portfolio economics.
@@ -42,6 +42,7 @@ Explore the Media Finance Guide as a connected system. The interactive graph sho
 - [[wiki/concepts/international-coproduction|International Coproduction]]
 - [[wiki/concepts/television-and-streaming-finance|Television and Streaming Finance]]
 - [[wiki/concepts/ip-monetization-beyond-screen|Monetizing IP Beyond the Screen]]
+- [[wiki/syntheses/one-film-from-term-sheet-to-final-payment|One Film from Term Sheet to Final Payment]] — a fictional walkthrough of the people, documents and cash decisions.
 - [[wiki/syntheses/film-finance-worked-example|Film Finance Worked Example and Model]]
 - [[wiki/syntheses/finance-and-ip-directory|Film Finance and IP Partner Directory]]
 

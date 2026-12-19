@@ -37,6 +37,10 @@ The [state’s application guide](https://georgia.org/sites/default/files/2026-1
 
 Continue with [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]].
 
+The state describes no annual credit pool to exhaust. For a 2027 shoot, work back from the Georgia start date and confirm the filing window and audit schedule with the film office.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
+
 ## Report Context
 
 ![[assets/research/georgia-incentive-region.png|FilmHedge regional snapshot locating Georgia and summarizing its incentive cash route alongside neighboring programs]]

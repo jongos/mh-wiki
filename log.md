@@ -2,7 +2,7 @@
 title: MediaHedge Wiki Activity Log
 type: operations
 status: current
-updated: 2026-08-10
+updated: 2026-12-19
 source_count: 17
 publish: false
 tags:
@@ -495,7 +495,7 @@ Append-only record. New entries go at the end and use the heading pattern define
 
 ## [2026-11-04] maintenance | Tighten Federal Tax Draft Prose
 
-- Skill: `C:\Users\jongo\.codex\skills\mojo-language\SKILL.md`. Reviewed both federal tax drafts against preserved pre-edit copies in ignored `.tmp_federal_mojo/20261104-063056/`.
+- Skill: `mojo-language`. Reviewed both federal tax drafts against preserved pre-edit copies in ignored `.tmp_federal_mojo/20261104-063056/`.
 - Updated: the two unpublished drafts and the federal-tax draft review record. Cut repeated caveats and made explanations more direct; retained substantive conditions, citations, numerical values and dated legislative status.
 - Validation: unchanged frontmatter, external URL and wikilink sets; numerical-value comparison and semantic review passed. Content lint returned only the existing Obsidian-registration error, with zero warnings; git diff --check passed. Existing HTML previews are stale after this prose edit.
 - Boundary: local prose edits only; no deletion, commit, push, publication, deployment, external sharing or Brain ingestion. No fresh legal-status verification performed.
@@ -606,3 +606,11 @@ Append-only record. New entries go at the end and use the heading pattern define
 - Updated the home, six concepts, eight state profiles, three syntheses, generated navigation, catalog, research backlog, contradictions and incentive source note. Added a five-way comparison, staged checklist, draw interruption, currency and release examples, streaming offers, junior and slate recoveries, and a reconciled calendar.
 - December checks cover application and funding constraints. New Mexico’s FY 2027 ceiling is confirmed. California category dates, unused capacity, individual eligibility and queue positions still require direct verification. No universal timing or market rates inferred.
 - Validation passed with 2,009 links, 82 tables, zero lint errors and zero warnings. Checked the hypothetical cash balances and waterfall against the existing narrative. The second release requires its own live audit and recovery verification.
+
+## [2026-12-19] maintenance | Publish One Film Walkthrough and Reconcile Provider and Incentive Reviews
+
+- Reviewed the open issues, PRs 32 and 33, the worked example, collateral, protection, servicing and return sources, retained provider contact records, official state materials, Olsberg SPI, funding pages, GovInfo status files and House hearing materials. The earlier b26b66a release had passed the full 82-file and 55-route audit.
+- Created One Film from Term Sheet to Final Payment. Integrated the role map, estimate, delivery and collection timeline, insurance and draw comparison, document limits, holdback example and reader questions into home, navigation, producer and financier routes and adjacent notes. No real transaction is depicted.
+- Carried the verified portions of both conflicting PRs into main. Added scoped listing and terms dates, revised program comparisons, checked bill actions separately from the hearing, retained the corrected Film Finances URL and tested the directory guard. The California February calendar conflict, current program balances and Olffi detail remain open.
+- Owner expressly authorized a limited exception for the historical November 4 log path and three contact destinations in the two 2026 PDFs. Updated manifest and provenance with prior hashes retained on the notes. All 55 pages rendered identically and all other links matched. No history rewrite or publisher-site replacement. Removed the archived-line exemption from Markdown lint.
+- Validation passed with zero lint errors or warnings, all 16 Windows checks and an independent Obsidian audit of 83 exact file hashes and 56 routes, sitemap, SEO and browser interactions. No private or unexpected files. Recovery milestone wiki-v1.33-one-film.

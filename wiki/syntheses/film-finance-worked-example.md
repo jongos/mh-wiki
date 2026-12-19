@@ -16,6 +16,8 @@ tags:
 
 This hypothetical USD example extends [[wiki/concepts/full-financing|Full Financing]] from closing through investor distributions. The workbook follows one production through its finance plan, cash schedule and waterfall. A separate example below compares three ways to borrow against a film’s future receipts.
 
+Read [[wiki/syntheses/one-film-from-term-sheet-to-final-payment|One Film from Term Sheet to Final Payment]] for the story behind the base case, including who checks delivery and releases each payment.
+
 ## Download and Use the Model
 
 [Download the Excel worked model](https://raw.githubusercontent.com/jongos/mh-wiki/main/assets/downloads/film-finance-worked-model.xlsx). Open it in Excel and edit the blue input cells on **Assumptions**. Select **1** for Base or **2** for Downside. Results, the 24-week production cash schedule and recoupment calculations update from the same inputs.

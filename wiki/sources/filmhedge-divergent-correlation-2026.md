@@ -6,7 +6,7 @@ updated: 2026-12-19
 as_of: 2026-09-03
 ingested: 2026-10-07
 source_file: "[[raw/sources/filmhedge-divergent-correlation-2026.pdf]]"
-source_hash: 3A45F2E0B4758E1AB021DEF89B2550D28A92D837B0075C34892FA45F6B6E5F14
+source_hash: B893639326F2938CEFBDB767CBE25E47DF0638C3A9814E6C0CE9E1AB997DD5A0
 source_kind: publisher-research
 authority: publisher-research-not-independent-validation
 source_count: 1
@@ -19,9 +19,9 @@ tags:
 
 # FilmHedge Divergent Correlation 2026
 
-## Contact Link Defect
+## Contact Link Correction
 
-Two links point to a local file in the retained PDF where a contact address was intended. The December 19, 2026 check covered the archived copy only. Use the publisher’s contact page. Preserve this snapshot and register any corrected export separately with a new hash.
+On December 19, 2026, the owner authorized a limited correction to the public repository copy. On pages 25 and 26 the contact links now open the printed email addresses. All page renders and other link destinations matched the prior version. The original remains in Git at b26b66a with SHA-256 3A45F2E0B4758E1AB021DEF89B2550D28A92D837B0075C34892FA45F6B6E5F14. This repair adds no independent evidence and does not change the publisher’s separate downloads.
 
 ## Scope and Authority
 
@@ -41,7 +41,7 @@ Full extracted text, material tables, notes, appendices and selected reused imag
 
 ## Provenance and Reuse
 
-Immutable snapshot: [[raw/sources/filmhedge-divergent-correlation-2026.pdf]]. SHA-256: `3A45F2E0B4758E1AB021DEF89B2550D28A92D837B0075C34892FA45F6B6E5F14`. The owner requested research references and relevant report imagery for this wiki. Only original FilmHedge explanatory/research figures are reused, with source-specific captions. Public reading links preserve the publisher download route; source PDFs remain excluded from Obsidian Publish but tracked in the intentionally public repository.
+Immutable snapshot: [[raw/sources/filmhedge-divergent-correlation-2026.pdf]]. SHA-256: `B893639326F2938CEFBDB767CBE25E47DF0638C3A9814E6C0CE9E1AB997DD5A0`. The owner requested research references and relevant report imagery for this wiki. Only original FilmHedge explanatory/research figures are reused, with source-specific captions. Public reading links preserve the publisher download route; source PDFs remain excluded from Obsidian Publish but tracked in the intentionally public repository.
 
 ## Related Pages
 

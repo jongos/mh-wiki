@@ -238,3 +238,7 @@ Six limited public-source research records support six category pages. Counts re
 - [[wiki/syntheses/producer-financing-route|Producer guide]] compares five structures and adds a staged document checklist and interrupted draw. [[wiki/syntheses/film-finance-worked-example|Worked model]] now has a calendar through final reconciliation.
 - [[wiki/concepts/distribution-economics|Distribution]] covers release loans, [[wiki/concepts/gap-collateral|gap]] covers junior claims, [[wiki/concepts/portfolio-construction|portfolio construction]] compares slate and single-title facilities, [[wiki/concepts/pre-sales-collateral|pre-sales]] traces conversion and [[wiki/concepts/television-and-streaming-finance|streaming]] compares two offers.
 - [[wiki/syntheses/us-film-tax-incentives|Eight state profiles]] separate the October baseline from December filing and capacity checks. No new archived evidence.
+
+## December 19, 2026 Reader Walkthrough and Verification
+
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment|One Film from Term Sheet to Final Payment]] connects the worked model, producer checklist and credit lifecycle. The example is fictional and adds no evidence. The directory hub and six category guides distinguish listing checks from funding terms. The incentive comparison and eight profiles retain dated agency and index checks. The two publisher PDF contact corrections preserve historical identity through prior hashes and Git history.

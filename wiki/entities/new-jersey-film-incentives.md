@@ -37,6 +37,10 @@ The [NJEDA FAQ, questions 13–15](https://www.njeda.gov/wp-content/uploads/2026
 
 Continue with [[wiki/concepts/tax-credit-collateral|Tax-Credit Collateral]].
 
+Ask NJEDA which fiscal year it would assign to a complete application. The published program allocations and purchase limits do not establish an available balance for the requested year.
+
+**Program listing checked December 19, 2026.** The [Olsberg SPI Global Incentives Index](https://www.o-spi.com/global-incentives-index), November 2026–April 2027 edition, also lists this state’s tax credit. Its October data identify the program. Use the agency sources above for timing and eligibility.
+
 ## Report Context
 
 ![[assets/research/new-jersey-incentive-region.png|FilmHedge regional snapshot locating New Jersey and summarizing its incentive cash route alongside neighboring programs]]

@@ -2,7 +2,7 @@
 title: How Film and Television Lending Works
 type: overview
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 17
 publish: true
 description: Understand how film and television lenders connect production funding, collateral, loan sizing, cash control, risk protection and repayment.
@@ -14,8 +14,7 @@ tags:
 
 # How Film and Television Lending Works
 
-> [!important] Why It Matters
-> A production loan needs both a credible repayment source and enough cash to finish and deliver the project. Underwriting tests these requirements together.
+A producer needs money for payroll today. A distributor might pay only after delivery, and a tax refund might arrive much later. The lender asks whether the production can finish on time and whether those future receipts will reach the repayment account. Follow [[wiki/syntheses/one-film-from-term-sheet-to-final-payment|one fictional film]] through both tests.
 
 The [[wiki/syntheses/media-finance-lending-landscape|Media Finance Lending Landscape]] includes distinct roles: a bank, specialty project lender, institutional credit manager, production insurer, completion guarantor and surety provider may all appear in one transaction while addressing different needs.
 

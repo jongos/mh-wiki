@@ -103,7 +103,7 @@ Use this glossary to translate recurring film-finance, credit and servicing term
 
 ## S-X
 
-**Sales estimate** - A forecast of what unsold rights may generate by territory, medium or window. It is not an executed receivable or a guaranteed sale. See [[wiki/concepts/gap-collateral|Gap Collateral]].
+**Sales estimate** - See [[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Read the Sales Estimate|the annotated sales sheet]]. A forecast of what unsold rights may generate by territory, medium or window. It is not an executed receivable or a guaranteed sale. See [[wiki/concepts/gap-collateral|Gap Collateral]].
 
 **Source-to-account matrix** - A mapping of each obligor, contract, territory, currency and expected payment date to the approved collection destination. See [[wiki/concepts/cash-control-and-waterfalls|Cash Control and Waterfalls]].
 
@@ -144,4 +144,4 @@ New York's [UCC deposit-account control provision](https://www.nysenate.gov/legi
 
 ## Continue Exploring
 
-[[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/overview|How the Model Works]] · [[wiki/syntheses/media-finance-lending-landscape|Market Landscape]] · [[wiki/syntheses/site-navigator|Site Navigator]]
+[[wiki/syntheses/one-film-from-term-sheet-to-final-payment#Who Controls What|Who Controls What]] · [[MediaHedge Knowledgebase|Home]] · [[wiki/syntheses/financier-diligence-route|Financier’s Guide]] · [[wiki/overview|How the Model Works]] · [[wiki/syntheses/media-finance-lending-landscape|Market Landscape]] · [[wiki/syntheses/site-navigator|Site Navigator]]

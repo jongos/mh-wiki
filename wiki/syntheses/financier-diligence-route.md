@@ -2,7 +2,7 @@
 title: Financier's Guide
 type: synthesis
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 source_count: 17
 publish: true
 description: Use eight financier-focused questions to evaluate financeability, repayment, sizing, control, protection, monitoring, recovery and portfolio economics.
@@ -109,6 +109,17 @@ Use the [[wiki/syntheses/filmhedge-research-library|FilmHedge Research Library]]
 ## Analysis and Inference
 
 The eight questions connect production funding, collateral, controls and investor cash outcomes into one review sequence.
+
+## What Still Needs a Decision
+
+The [[wiki/syntheses/producer-financing-route#Questions Before You Apply|producer questions]] explain why the guide cannot quote or approve a deal. Use these records to resolve the remaining questions.
+
+| Question | What the Guide Cannot Establish | Evidence to Obtain |
+| --- | --- | --- |
+| Which rules apply? | The mandate version and who may approve an exception | Dated mandate, decision record and delegated powers |
+| Who owes the payment? | Which legal issuer stands behind a brand | Executed instrument, named beneficiary and authority to sign |
+| Who can act after closing? | Reporting frequency, reserved decisions or waiver rights | Servicing agreement, reporting calendar and required consents |
+| What has an investment earned? | A verified performance record for a proposed portfolio | Reconciled cash flows, losses, recoveries and measurement period |
 
 ## Continue Exploring
 

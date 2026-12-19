@@ -501,18 +501,7 @@ foreach ($file in $markdownFiles) {
     $structureLines = $content -split '\r?\n'
     for ($lineIndex = 0; $lineIndex -lt $structureLines.Count; $lineIndex++) {
         if ($structureLines[$lineIndex] -match '(?:[a-z]:[\\/]+Users[\\/]+|file:/+[a-z]:/)') {
-            # Preserve only the exact historical line in the append-only log.
-            $legacyLine = $false
-            if ($relative -eq 'log.md' -and $lineIndex -eq 497) {
-                $sha = [Security.Cryptography.SHA256]::Create()
-                try {
-                    $hash = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($structureLines[$lineIndex]))
-                    $legacyLine = [BitConverter]::ToString($hash).Replace('-', '') -eq '336e1c5f518726f52f994f06f01d10207e0531ee662f4e99b9c63dee7988e4a2'
-                } finally { $sha.Dispose() }
-            }
-            if (-not $legacyLine) {
-                $errors.Add("Local Windows path in Markdown (redacted): ${relative}:$($lineIndex + 1)")
-            }
+            $errors.Add("Local Windows path in Markdown (redacted): ${relative}:$($lineIndex + 1)")
         }
         if ($structureLines[$lineIndex] -notmatch '^[ \t]*(`{3,}|~{3,})') {
             continue
@@ -978,6 +967,29 @@ foreach ($file in $wikiFiles) {
 
         $visibleContent = [regex]::Replace($content, '(?s)<!--.*?-->', '')
         $visibleContent = Mask-MarkdownCode -Content $visibleContent
+        if ($visibleContent -match 'https?://(?:www\.)?filmfinances\.com/about\b') {
+            $errors.Add("Retired Film Finances URL in $relative")
+        }
+        if ($relative -match '^wiki/syntheses/(finance-and-ip-directory|film-tv-lenders|film-tv-grants-and-public-funds|film-tv-equity-investors-and-funds|production-insurance-providers|completion-bond-companies|film-finance-external-directories)\.md$') {
+            if ($visibleContent -notmatch '\| Listing Checked \|') {
+                $errors.Add("Missing listing check column in $relative")
+            }
+            $compareTerms = $relative -match '/film-tv-(lenders|grants-and-public-funds)\.md$'
+            if ($compareTerms -and $visibleContent -notmatch '\| Published (Amount|Award or Funding) \| Intake Cycle \| Terms Checked \|') {
+                $errors.Add("Missing comparison columns in $relative")
+            }
+            foreach ($row in ($visibleContent -split '\r?\n')) {
+                if ($row -notmatch '^\| \[') { continue }
+                $cells = $row.Trim().Trim('|') -split '(?<!\\)\|'
+                if ($cells.Count -lt 4 -or $cells[3].Trim() -notmatch '^\d{4}-\d{2}-\d{2}$') {
+                    $errors.Add("Missing listing date in $relative")
+                }
+                if ($compareTerms -and ($cells.Count -ne 7 -or ($cells[6].Trim() -notmatch '^\d{4}-\d{2}-\d{2}$' -and
+                    ($cells[4].Trim() -ne [string][char]0x2014 -or $cells[5].Trim() -ne [string][char]0x2014 -or $cells[6].Trim() -ne [string][char]0x2014)))) {
+                    $errors.Add("Missing terms review date in $relative")
+                }
+            }
+        }
         if ($visibleContent -notmatch [regex]::Escape('[[MediaHedge Knowledgebase')) {
             $errors.Add("Published wiki page does not link back to the public home: $relative")
         }
