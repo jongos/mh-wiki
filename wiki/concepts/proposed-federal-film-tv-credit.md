@@ -2,8 +2,8 @@
 title: Proposed Federal Film and Television Credit
 type: concept
 status: current
-updated: 2026-11-15
-as_of: 2026-11-15
+updated: 2026-12-19
+as_of: 2026-12-19
 source_count: 4
 publish: true
 description: Read the introduced federal film and television credit proposal, its eligibility tests, rates, transfer provisions and limits. It is not enacted law.
@@ -17,6 +17,8 @@ tags:
 H.R. 10582 and S. 5552 would create an American film and television production credit under a new §45BB. Both bills remain introduced. Existing [[wiki/concepts/section-168k-film-tv-deductions|Section 168(k) Deductions]] and state programs in the [[wiki/syntheses/us-film-tax-incentives|U.S. Incentive Guide]] have separate rules.
 
 Official bill-status review: November 15, 2026. Both bills remain at their initial committee referrals. Exclude the proposed credit from committed production financing.
+
+**December 2026 update.** The House Ways and Means Committee held a hearing on tax policy and the film and television industries on December 10, 2026, with witnesses from SAG-AFTRA, IATSE, and the industry. A hearing is not a vote: neither bill has passed committee, and trade reporting in mid-December described the incentive as stalled in the lame-duck Congress, with advocates shifting their focus to 2027. Written statements for the hearing record were due December 24, 2026. Until a bill is enacted, treat this credit as a proposal to watch, not a source of funds to plan around.
 
 ## Legislative Status and Compared Texts
 

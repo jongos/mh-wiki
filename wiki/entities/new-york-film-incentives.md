@@ -2,7 +2,7 @@
 title: New York Film and Television Incentives
 type: entity
 status: current
-updated: 2026-11-15
+updated: 2026-12-19
 as_of: 2026-10-06
 source_count: 1
 publish: true
@@ -23,7 +23,9 @@ The main program offers 30% of qualified production expenses with $700 million a
 
 ## Independent-Film Route
 
-The separate independent-film program has a $100 million annual allocation and a 30% starting credit on qualified costs, with its own ownership and application-window requirements. A project cannot claim both the main and independent-film production credits. See [ESD’s independent-film program](https://esd.ny.gov/new-york-state-independent-film-production-tax-credit-program).
+The separate independent-film program has a $100 million annual allocation and a 30% starting credit on qualified costs, with its own ownership and application-window requirements. A project cannot claim both the main and independent-film production credits.
+
+Independent-film money is allocated in pools by qualified-cost size — Pool 1 covers productions at or below $10 million in qualified costs — and each pool's annual funds can run out before the year does. When that happens, an otherwise eligible project waits for the next application window rather than receiving an award. In practice this means the credit behind a financing plan is only as firm as the allocation letter: an estimate of qualified spend, however careful, is not yet money a lender can count. Check the current pool balance and window dates with Empire State Development before treating an independent-film credit as committed collateral. See [ESD’s independent-film program](https://esd.ny.gov/new-york-state-independent-film-production-tax-credit-program).
 
 ## Route to Cash
 
